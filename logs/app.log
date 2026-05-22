@@ -1,0 +1,655 @@
+2026-05-22 14:00:17,087 [DEBUG] [database.py:get_connection:22] - Kết nối SQLite thành công.
+2026-05-22 14:00:17,089 [DEBUG] [database.py:db_session:50] - Đã đóng kết nối Database an toàn qua db_session.
+2026-05-22 14:00:17,089 [DEBUG] [finance_service.py:get_categories:30] - Kết quả get_categories(): Lấy ra 7 danh mục.
+2026-05-22 14:00:17,115 [DEBUG] [finance_service.py:get_budget:319] - Gọi get_budget(category='Tiền lương', month='2026-05')
+2026-05-22 14:00:17,115 [DEBUG] [database.py:get_connection:19] - Đang kết nối tới SQLite Database: d:\Desktop\finance_manager\data\finance.db
+2026-05-22 14:00:17,115 [DEBUG] [database.py:get_connection:22] - Kết nối SQLite thành công.
+2026-05-22 14:00:17,115 [DEBUG] [database.py:db_session:50] - Đã đóng kết nối Database an toàn qua db_session.
+2026-05-22 14:00:17,115 [DEBUG] [finance_service.py:get_budget:329] - Kết quả get_budget(): Hạn mức=None
+2026-05-22 14:00:17,300 [INFO] [main_controller.py:refresh_dashboard:202] - Yêu cầu cập nhật biểu đồ Dashboard hệ thống.
+2026-05-22 14:00:17,483 [DEBUG] [finance_service.py:get_expenses_by_category:194] - Gọi get_expenses_by_category()
+2026-05-22 14:00:17,484 [DEBUG] [finance_service.py:get_all_transactions:179] - Gọi get_all_transactions()
+2026-05-22 14:00:17,484 [DEBUG] [database.py:get_connection:19] - Đang kết nối tới SQLite Database: d:\Desktop\finance_manager\data\finance.db
+2026-05-22 14:00:17,484 [DEBUG] [database.py:get_connection:22] - Kết nối SQLite thành công.
+2026-05-22 14:00:17,488 [DEBUG] [database.py:db_session:50] - Đã đóng kết nối Database an toàn qua db_session.
+2026-05-22 14:00:17,492 [DEBUG] [finance_service.py:get_all_transactions:187] - Kết quả get_all_transactions(): Lấy ra 1001 giao dịch.
+2026-05-22 14:00:17,497 [DEBUG] [finance_service.py:get_expenses_by_category:207] - Tính cơ cấu chi tiêu thành công. Số nhóm chi tiêu: 5
+2026-05-22 14:00:17,497 [DEBUG] [finance_service.py:get_spending_trend:214] - Gọi get_spending_trend() - chạy biểu đồ xu hướng chi tiêu
+2026-05-22 14:00:17,497 [DEBUG] [finance_service.py:get_all_transactions:179] - Gọi get_all_transactions()
+2026-05-22 14:00:17,498 [DEBUG] [database.py:get_connection:19] - Đang kết nối tới SQLite Database: d:\Desktop\finance_manager\data\finance.db
+2026-05-22 14:00:17,499 [DEBUG] [database.py:get_connection:22] - Kết nối SQLite thành công.
+2026-05-22 14:00:17,506 [DEBUG] [database.py:db_session:50] - Đã đóng kết nối Database an toàn qua db_session.
+2026-05-22 14:00:17,508 [DEBUG] [finance_service.py:get_all_transactions:187] - Kết quả get_all_transactions(): Lấy ra 1001 giao dịch.
+2026-05-22 14:00:17,512 [DEBUG] [finance_service.py:get_spending_trend:232] - Tính toán xu hướng chi tiêu thành công. Số tháng: 6
+2026-05-22 14:00:17,514 [INFO] [main_controller.py:_on_dashboard_success:216] - Tải dữ liệu biểu đồ Dashboard thành công.
+2026-05-22 14:00:17,572 [INFO] [stats_tab.py:update_charts:160] - Vẽ lại biểu đồ thống kê theo tháng: 2026-05
+2026-05-22 14:00:17,581 [DEBUG] [finance_service.py:get_all_transactions:179] - Gọi get_all_transactions()
+2026-05-22 14:00:17,581 [DEBUG] [database.py:get_connection:19] - Đang kết nối tới SQLite Database: d:\Desktop\finance_manager\data\finance.db
+2026-05-22 14:00:17,582 [DEBUG] [database.py:get_connection:22] - Kết nối SQLite thành công.
+2026-05-22 14:00:17,584 [DEBUG] [database.py:db_session:50] - Đã đóng kết nối Database an toàn qua db_session.
+2026-05-22 14:00:17,585 [DEBUG] [finance_service.py:get_all_transactions:187] - Kết quả get_all_transactions(): Lấy ra 1001 giao dịch.
+2026-05-22 14:00:17,613 [DEBUG] [main_controller.py:get_usage:330] - Lấy bảng ngân sách sử dụng tháng 2026-05
+2026-05-22 14:00:17,613 [DEBUG] [finance_service.py:get_usage:433] - Gọi get_usage(month='2026-05')
+2026-05-22 14:00:17,613 [DEBUG] [finance_service.py:get_all_budgets:336] - Gọi get_all_budgets(month='2026-05')
+2026-05-22 14:00:17,613 [DEBUG] [database.py:get_connection:19] - Đang kết nối tới SQLite Database: d:\Desktop\finance_manager\data\finance.db
+2026-05-22 14:00:17,614 [DEBUG] [database.py:get_connection:22] - Kết nối SQLite thành công.
+2026-05-22 14:00:17,614 [DEBUG] [database.py:db_session:50] - Đã đóng kết nối Database an toàn qua db_session.
+2026-05-22 14:00:17,614 [DEBUG] [finance_service.py:get_all_budgets:346] - Kết quả get_all_budgets(): Tìm thấy 0 hạn mức.
+2026-05-22 14:00:17,614 [DEBUG] [finance_service.py:get_spent_by_category:413] - Gọi get_spent_by_category(month='2026-05')
+2026-05-22 14:00:17,614 [DEBUG] [database.py:get_connection:19] - Đang kết nối tới SQLite Database: d:\Desktop\finance_manager\data\finance.db
+2026-05-22 14:00:17,614 [DEBUG] [database.py:get_connection:22] - Kết nối SQLite thành công.
+2026-05-22 14:00:17,615 [DEBUG] [database.py:db_session:50] - Đã đóng kết nối Database an toàn qua db_session.
+2026-05-22 14:00:17,615 [DEBUG] [finance_service.py:get_spent_by_category:426] - Kết quả get_spent_by_category(): {'Di chuyển': 1680000.0, 'Giải trí': 10468000.0, 'Khác': 7105000.0, 'Tiền thuê': 33731000.0, 'Ăn uống': 1990000.0}
+2026-05-22 14:00:17,615 [DEBUG] [finance_service.py:get_usage:465] - Lấy biểu đồ sử dụng ngân sách tháng 2026-05 thành công. Số danh mục: 0
+2026-05-22 14:00:17,782 [DEBUG] [main_controller.py:get_usage:330] - Lấy bảng ngân sách sử dụng tháng 2026-05
+2026-05-22 14:00:17,782 [DEBUG] [finance_service.py:get_usage:433] - Gọi get_usage(month='2026-05')
+2026-05-22 14:00:17,782 [DEBUG] [finance_service.py:get_all_budgets:336] - Gọi get_all_budgets(month='2026-05')
+2026-05-22 14:00:17,782 [DEBUG] [database.py:get_connection:19] - Đang kết nối tới SQLite Database: d:\Desktop\finance_manager\data\finance.db
+2026-05-22 14:00:17,783 [DEBUG] [database.py:get_connection:22] - Kết nối SQLite thành công.
+2026-05-22 14:00:17,783 [DEBUG] [database.py:db_session:50] - Đã đóng kết nối Database an toàn qua db_session.
+2026-05-22 14:00:17,783 [DEBUG] [finance_service.py:get_all_budgets:346] - Kết quả get_all_budgets(): Tìm thấy 0 hạn mức.
+2026-05-22 14:00:17,783 [DEBUG] [finance_service.py:get_spent_by_category:413] - Gọi get_spent_by_category(month='2026-05')
+2026-05-22 14:00:17,783 [DEBUG] [database.py:get_connection:19] - Đang kết nối tới SQLite Database: d:\Desktop\finance_manager\data\finance.db
+2026-05-22 14:00:17,783 [DEBUG] [database.py:get_connection:22] - Kết nối SQLite thành công.
+2026-05-22 14:00:17,784 [DEBUG] [database.py:db_session:50] - Đã đóng kết nối Database an toàn qua db_session.
+2026-05-22 14:00:17,784 [DEBUG] [finance_service.py:get_spent_by_category:426] - Kết quả get_spent_by_category(): {'Di chuyển': 1680000.0, 'Giải trí': 10468000.0, 'Khác': 7105000.0, 'Tiền thuê': 33731000.0, 'Ăn uống': 1990000.0}
+2026-05-22 14:00:17,784 [DEBUG] [finance_service.py:get_usage:465] - Lấy biểu đồ sử dụng ngân sách tháng 2026-05 thành công. Số danh mục: 0
+2026-05-22 14:00:17,787 [DEBUG] [main_controller.py:get_categories:247] - Gọi get_categories() từ View.
+2026-05-22 14:00:17,787 [DEBUG] [finance_service.py:get_categories:23] - Gọi get_categories()
+2026-05-22 14:00:17,788 [DEBUG] [database.py:get_connection:19] - Đang kết nối tới SQLite Database: d:\Desktop\finance_manager\data\finance.db
+2026-05-22 14:00:17,788 [DEBUG] [database.py:get_connection:22] - Kết nối SQLite thành công.
+2026-05-22 14:00:17,788 [DEBUG] [database.py:db_session:50] - Đã đóng kết nối Database an toàn qua db_session.
+2026-05-22 14:00:17,788 [DEBUG] [finance_service.py:get_categories:30] - Kết quả get_categories(): Lấy ra 7 danh mục.
+2026-05-22 14:00:17,920 [DEBUG] [finance_service.py:get_budget:319] - Gọi get_budget(category='Tiền lương', month='2026-05')
+2026-05-22 14:00:17,920 [DEBUG] [database.py:get_connection:19] - Đang kết nối tới SQLite Database: d:\Desktop\finance_manager\data\finance.db
+2026-05-22 14:00:17,921 [DEBUG] [database.py:get_connection:22] - Kết nối SQLite thành công.
+2026-05-22 14:00:17,921 [DEBUG] [database.py:db_session:50] - Đã đóng kết nối Database an toàn qua db_session.
+2026-05-22 14:00:17,921 [DEBUG] [finance_service.py:get_budget:329] - Kết quả get_budget(): Hạn mức=None
+2026-05-22 14:00:18,024 [DEBUG] [main_controller.py:check_alerts:338] - Kiểm tra cảnh báo hạn mức: month='2026-05', category=None
+2026-05-22 14:00:18,024 [DEBUG] [finance_service.py:check_alerts:472] - Gọi check_alerts(month='2026-05', category=None)
+2026-05-22 14:00:18,025 [DEBUG] [finance_service.py:get_usage:433] - Gọi get_usage(month='2026-05')
+2026-05-22 14:00:18,025 [DEBUG] [finance_service.py:get_all_budgets:336] - Gọi get_all_budgets(month='2026-05')
+2026-05-22 14:00:18,025 [DEBUG] [database.py:get_connection:19] - Đang kết nối tới SQLite Database: d:\Desktop\finance_manager\data\finance.db
+2026-05-22 14:00:18,025 [DEBUG] [database.py:get_connection:22] - Kết nối SQLite thành công.
+2026-05-22 14:00:18,025 [DEBUG] [database.py:db_session:50] - Đã đóng kết nối Database an toàn qua db_session.
+2026-05-22 14:00:18,025 [DEBUG] [finance_service.py:get_all_budgets:346] - Kết quả get_all_budgets(): Tìm thấy 0 hạn mức.
+2026-05-22 14:00:18,025 [DEBUG] [finance_service.py:get_spent_by_category:413] - Gọi get_spent_by_category(month='2026-05')
+2026-05-22 14:00:18,025 [DEBUG] [database.py:get_connection:19] - Đang kết nối tới SQLite Database: d:\Desktop\finance_manager\data\finance.db
+2026-05-22 14:00:18,025 [DEBUG] [database.py:get_connection:22] - Kết nối SQLite thành công.
+2026-05-22 14:00:18,026 [DEBUG] [database.py:db_session:50] - Đã đóng kết nối Database an toàn qua db_session.
+2026-05-22 14:00:18,026 [DEBUG] [finance_service.py:get_spent_by_category:426] - Kết quả get_spent_by_category(): {'Di chuyển': 1680000.0, 'Giải trí': 10468000.0, 'Khác': 7105000.0, 'Tiền thuê': 33731000.0, 'Ăn uống': 1990000.0}
+2026-05-22 14:00:18,026 [DEBUG] [finance_service.py:get_usage:465] - Lấy biểu đồ sử dụng ngân sách tháng 2026-05 thành công. Số danh mục: 0
+2026-05-22 14:00:18,026 [DEBUG] [finance_service.py:check_alerts:481] - Kết quả check_alerts(): Có 0 cảnh báo vượt/sắp vượt hạn mức.
+2026-05-22 14:00:18,038 [DEBUG] [main_controller.py:get_usage:330] - Lấy bảng ngân sách sử dụng tháng 2026-05
+2026-05-22 14:00:18,038 [DEBUG] [finance_service.py:get_usage:433] - Gọi get_usage(month='2026-05')
+2026-05-22 14:00:18,038 [DEBUG] [finance_service.py:get_all_budgets:336] - Gọi get_all_budgets(month='2026-05')
+2026-05-22 14:00:18,038 [DEBUG] [database.py:get_connection:19] - Đang kết nối tới SQLite Database: d:\Desktop\finance_manager\data\finance.db
+2026-05-22 14:00:18,038 [DEBUG] [database.py:get_connection:22] - Kết nối SQLite thành công.
+2026-05-22 14:00:18,039 [DEBUG] [database.py:db_session:50] - Đã đóng kết nối Database an toàn qua db_session.
+2026-05-22 14:00:18,039 [DEBUG] [finance_service.py:get_all_budgets:346] - Kết quả get_all_budgets(): Tìm thấy 0 hạn mức.
+2026-05-22 14:00:18,039 [DEBUG] [finance_service.py:get_spent_by_category:413] - Gọi get_spent_by_category(month='2026-05')
+2026-05-22 14:00:18,039 [DEBUG] [database.py:get_connection:19] - Đang kết nối tới SQLite Database: d:\Desktop\finance_manager\data\finance.db
+2026-05-22 14:00:18,039 [DEBUG] [database.py:get_connection:22] - Kết nối SQLite thành công.
+2026-05-22 14:00:18,039 [DEBUG] [database.py:db_session:50] - Đã đóng kết nối Database an toàn qua db_session.
+2026-05-22 14:00:18,039 [DEBUG] [finance_service.py:get_spent_by_category:426] - Kết quả get_spent_by_category(): {'Di chuyển': 1680000.0, 'Giải trí': 10468000.0, 'Khác': 7105000.0, 'Tiền thuê': 33731000.0, 'Ăn uống': 1990000.0}
+2026-05-22 14:00:18,039 [DEBUG] [finance_service.py:get_usage:465] - Lấy biểu đồ sử dụng ngân sách tháng 2026-05 thành công. Số danh mục: 0
+2026-05-22 14:00:18,104 [DEBUG] [main_controller.py:get_savings_goal:364] - Lấy hạn mức mục tiêu tiết kiệm tháng 2026-05
+2026-05-22 14:00:18,104 [DEBUG] [finance_service.py:get_savings_goal:509] - Gọi get_savings_goal(month='2026-05')
+2026-05-22 14:00:18,104 [DEBUG] [database.py:get_connection:19] - Đang kết nối tới SQLite Database: d:\Desktop\finance_manager\data\finance.db
+2026-05-22 14:00:18,105 [DEBUG] [database.py:get_connection:22] - Kết nối SQLite thành công.
+2026-05-22 14:00:18,105 [DEBUG] [database.py:db_session:50] - Đã đóng kết nối Database an toàn qua db_session.
+2026-05-22 14:00:18,105 [DEBUG] [finance_service.py:get_savings_goal:516] - Kết quả get_savings_goal(): Mục tiêu=10000000.0 ₫
+2026-05-22 14:00:18,110 [DEBUG] [main_controller.py:get_savings_progress:356] - Lấy tiến độ tiết kiệm tháng 2026-05
+2026-05-22 14:00:18,110 [DEBUG] [finance_service.py:get_savings_progress:523] - Gọi get_savings_progress(month='2026-05')
+2026-05-22 14:00:18,110 [DEBUG] [database.py:get_connection:19] - Đang kết nối tới SQLite Database: d:\Desktop\finance_manager\data\finance.db
+2026-05-22 14:00:18,110 [DEBUG] [database.py:get_connection:22] - Kết nối SQLite thành công.
+2026-05-22 14:00:18,111 [DEBUG] [database.py:db_session:50] - Đã đóng kết nối Database an toàn qua db_session.
+2026-05-22 14:00:18,111 [DEBUG] [finance_service.py:get_savings_goal:509] - Gọi get_savings_goal(month='2026-05')
+2026-05-22 14:00:18,111 [DEBUG] [database.py:get_connection:19] - Đang kết nối tới SQLite Database: d:\Desktop\finance_manager\data\finance.db
+2026-05-22 14:00:18,111 [DEBUG] [database.py:get_connection:22] - Kết nối SQLite thành công.
+2026-05-22 14:00:18,111 [DEBUG] [database.py:db_session:50] - Đã đóng kết nối Database an toàn qua db_session.
+2026-05-22 14:00:18,111 [DEBUG] [finance_service.py:get_savings_goal:516] - Kết quả get_savings_goal(): Mục tiêu=10000000.0 ₫
+2026-05-22 14:00:18,111 [DEBUG] [finance_service.py:get_savings_progress:567] - Tính toán tiến độ tiết kiệm thành công: {'goal': 10000000.0, 'total_income': 128436000.0, 'total_expense': 54974000.0, 'actual_saving': 73462000.0, 'gap': 63462000.0, 'pct_achieved': 734.62, 'status': '🎉 Đạt mục tiêu'}
+2026-05-22 14:00:23,003 [DEBUG] [main_controller.py:get_usage:330] - Lấy bảng ngân sách sử dụng tháng 2026-05
+2026-05-22 14:00:23,003 [DEBUG] [finance_service.py:get_usage:433] - Gọi get_usage(month='2026-05')
+2026-05-22 14:00:23,003 [DEBUG] [finance_service.py:get_all_budgets:336] - Gọi get_all_budgets(month='2026-05')
+2026-05-22 14:00:23,003 [DEBUG] [database.py:get_connection:19] - Đang kết nối tới SQLite Database: d:\Desktop\finance_manager\data\finance.db
+2026-05-22 14:00:23,004 [DEBUG] [database.py:get_connection:22] - Kết nối SQLite thành công.
+2026-05-22 14:00:23,004 [DEBUG] [database.py:db_session:50] - Đã đóng kết nối Database an toàn qua db_session.
+2026-05-22 14:00:23,004 [DEBUG] [finance_service.py:get_all_budgets:346] - Kết quả get_all_budgets(): Tìm thấy 0 hạn mức.
+2026-05-22 14:00:23,004 [DEBUG] [finance_service.py:get_spent_by_category:413] - Gọi get_spent_by_category(month='2026-05')
+2026-05-22 14:00:23,004 [DEBUG] [database.py:get_connection:19] - Đang kết nối tới SQLite Database: d:\Desktop\finance_manager\data\finance.db
+2026-05-22 14:00:23,004 [DEBUG] [database.py:get_connection:22] - Kết nối SQLite thành công.
+2026-05-22 14:00:23,005 [DEBUG] [database.py:db_session:50] - Đã đóng kết nối Database an toàn qua db_session.
+2026-05-22 14:00:23,005 [DEBUG] [finance_service.py:get_spent_by_category:426] - Kết quả get_spent_by_category(): {'Di chuyển': 1680000.0, 'Giải trí': 10468000.0, 'Khác': 7105000.0, 'Tiền thuê': 33731000.0, 'Ăn uống': 1990000.0}
+2026-05-22 14:00:23,005 [DEBUG] [finance_service.py:get_usage:465] - Lấy biểu đồ sử dụng ngân sách tháng 2026-05 thành công. Số danh mục: 0
+2026-05-22 14:00:23,010 [DEBUG] [main_controller.py:get_categories:247] - Gọi get_categories() từ View.
+2026-05-22 14:00:23,010 [DEBUG] [finance_service.py:get_categories:23] - Gọi get_categories()
+2026-05-22 14:00:23,010 [DEBUG] [database.py:get_connection:19] - Đang kết nối tới SQLite Database: d:\Desktop\finance_manager\data\finance.db
+2026-05-22 14:00:23,011 [DEBUG] [database.py:get_connection:22] - Kết nối SQLite thành công.
+2026-05-22 14:00:23,011 [DEBUG] [database.py:db_session:50] - Đã đóng kết nối Database an toàn qua db_session.
+2026-05-22 14:00:23,011 [DEBUG] [finance_service.py:get_categories:30] - Kết quả get_categories(): Lấy ra 7 danh mục.
+2026-05-22 14:00:23,043 [DEBUG] [finance_service.py:get_budget:319] - Gọi get_budget(category='Tiền lương', month='2026-05')
+2026-05-22 14:00:23,044 [DEBUG] [database.py:get_connection:19] - Đang kết nối tới SQLite Database: d:\Desktop\finance_manager\data\finance.db
+2026-05-22 14:00:23,044 [DEBUG] [database.py:get_connection:22] - Kết nối SQLite thành công.
+2026-05-22 14:00:23,044 [DEBUG] [database.py:db_session:50] - Đã đóng kết nối Database an toàn qua db_session.
+2026-05-22 14:00:23,044 [DEBUG] [finance_service.py:get_budget:329] - Kết quả get_budget(): Hạn mức=None
+2026-05-22 14:00:23,407 [DEBUG] [main_controller.py:check_alerts:338] - Kiểm tra cảnh báo hạn mức: month='2026-05', category=None
+2026-05-22 14:00:23,407 [DEBUG] [finance_service.py:check_alerts:472] - Gọi check_alerts(month='2026-05', category=None)
+2026-05-22 14:00:23,407 [DEBUG] [finance_service.py:get_usage:433] - Gọi get_usage(month='2026-05')
+2026-05-22 14:00:23,407 [DEBUG] [finance_service.py:get_all_budgets:336] - Gọi get_all_budgets(month='2026-05')
+2026-05-22 14:00:23,408 [DEBUG] [database.py:get_connection:19] - Đang kết nối tới SQLite Database: d:\Desktop\finance_manager\data\finance.db
+2026-05-22 14:00:23,408 [DEBUG] [database.py:get_connection:22] - Kết nối SQLite thành công.
+2026-05-22 14:00:23,409 [DEBUG] [database.py:db_session:50] - Đã đóng kết nối Database an toàn qua db_session.
+2026-05-22 14:00:23,409 [DEBUG] [finance_service.py:get_all_budgets:346] - Kết quả get_all_budgets(): Tìm thấy 0 hạn mức.
+2026-05-22 14:00:23,409 [DEBUG] [finance_service.py:get_spent_by_category:413] - Gọi get_spent_by_category(month='2026-05')
+2026-05-22 14:00:23,409 [DEBUG] [database.py:get_connection:19] - Đang kết nối tới SQLite Database: d:\Desktop\finance_manager\data\finance.db
+2026-05-22 14:00:23,410 [DEBUG] [database.py:get_connection:22] - Kết nối SQLite thành công.
+2026-05-22 14:00:23,411 [DEBUG] [database.py:db_session:50] - Đã đóng kết nối Database an toàn qua db_session.
+2026-05-22 14:00:23,412 [DEBUG] [finance_service.py:get_spent_by_category:426] - Kết quả get_spent_by_category(): {'Di chuyển': 1680000.0, 'Giải trí': 10468000.0, 'Khác': 7105000.0, 'Tiền thuê': 33731000.0, 'Ăn uống': 1990000.0}
+2026-05-22 14:00:23,412 [DEBUG] [finance_service.py:get_usage:465] - Lấy biểu đồ sử dụng ngân sách tháng 2026-05 thành công. Số danh mục: 0
+2026-05-22 14:00:23,412 [DEBUG] [finance_service.py:check_alerts:481] - Kết quả check_alerts(): Có 0 cảnh báo vượt/sắp vượt hạn mức.
+2026-05-22 14:00:23,436 [DEBUG] [main_controller.py:get_usage:330] - Lấy bảng ngân sách sử dụng tháng 2026-05
+2026-05-22 14:00:23,437 [DEBUG] [finance_service.py:get_usage:433] - Gọi get_usage(month='2026-05')
+2026-05-22 14:00:23,437 [DEBUG] [finance_service.py:get_all_budgets:336] - Gọi get_all_budgets(month='2026-05')
+2026-05-22 14:00:23,437 [DEBUG] [database.py:get_connection:19] - Đang kết nối tới SQLite Database: d:\Desktop\finance_manager\data\finance.db
+2026-05-22 14:00:23,437 [DEBUG] [database.py:get_connection:22] - Kết nối SQLite thành công.
+2026-05-22 14:00:23,438 [DEBUG] [database.py:db_session:50] - Đã đóng kết nối Database an toàn qua db_session.
+2026-05-22 14:00:23,438 [DEBUG] [finance_service.py:get_all_budgets:346] - Kết quả get_all_budgets(): Tìm thấy 0 hạn mức.
+2026-05-22 14:00:23,438 [DEBUG] [finance_service.py:get_spent_by_category:413] - Gọi get_spent_by_category(month='2026-05')
+2026-05-22 14:00:23,439 [DEBUG] [database.py:get_connection:19] - Đang kết nối tới SQLite Database: d:\Desktop\finance_manager\data\finance.db
+2026-05-22 14:00:23,439 [DEBUG] [database.py:get_connection:22] - Kết nối SQLite thành công.
+2026-05-22 14:00:23,440 [DEBUG] [database.py:db_session:50] - Đã đóng kết nối Database an toàn qua db_session.
+2026-05-22 14:00:23,440 [DEBUG] [finance_service.py:get_spent_by_category:426] - Kết quả get_spent_by_category(): {'Di chuyển': 1680000.0, 'Giải trí': 10468000.0, 'Khác': 7105000.0, 'Tiền thuê': 33731000.0, 'Ăn uống': 1990000.0}
+2026-05-22 14:00:23,440 [DEBUG] [finance_service.py:get_usage:465] - Lấy biểu đồ sử dụng ngân sách tháng 2026-05 thành công. Số danh mục: 0
+2026-05-22 14:00:23,821 [INFO] [main_controller.py:refresh_dashboard:202] - Yêu cầu cập nhật biểu đồ Dashboard hệ thống.
+2026-05-22 14:00:24,080 [DEBUG] [finance_service.py:get_expenses_by_category:194] - Gọi get_expenses_by_category()
+2026-05-22 14:00:24,081 [DEBUG] [finance_service.py:get_all_transactions:179] - Gọi get_all_transactions()
+2026-05-22 14:00:24,081 [DEBUG] [database.py:get_connection:19] - Đang kết nối tới SQLite Database: d:\Desktop\finance_manager\data\finance.db
+2026-05-22 14:00:24,082 [DEBUG] [database.py:get_connection:22] - Kết nối SQLite thành công.
+2026-05-22 14:00:24,087 [DEBUG] [database.py:db_session:50] - Đã đóng kết nối Database an toàn qua db_session.
+2026-05-22 14:00:24,089 [DEBUG] [finance_service.py:get_all_transactions:187] - Kết quả get_all_transactions(): Lấy ra 1001 giao dịch.
+2026-05-22 14:00:24,091 [DEBUG] [finance_service.py:get_expenses_by_category:207] - Tính cơ cấu chi tiêu thành công. Số nhóm chi tiêu: 5
+2026-05-22 14:00:24,091 [DEBUG] [finance_service.py:get_spending_trend:214] - Gọi get_spending_trend() - chạy biểu đồ xu hướng chi tiêu
+2026-05-22 14:00:24,091 [DEBUG] [finance_service.py:get_all_transactions:179] - Gọi get_all_transactions()
+2026-05-22 14:00:24,091 [DEBUG] [database.py:get_connection:19] - Đang kết nối tới SQLite Database: d:\Desktop\finance_manager\data\finance.db
+2026-05-22 14:00:24,092 [DEBUG] [database.py:get_connection:22] - Kết nối SQLite thành công.
+2026-05-22 14:00:24,095 [DEBUG] [database.py:db_session:50] - Đã đóng kết nối Database an toàn qua db_session.
+2026-05-22 14:00:24,097 [DEBUG] [finance_service.py:get_all_transactions:187] - Kết quả get_all_transactions(): Lấy ra 1001 giao dịch.
+2026-05-22 14:00:24,100 [DEBUG] [finance_service.py:get_spending_trend:232] - Tính toán xu hướng chi tiêu thành công. Số tháng: 6
+2026-05-22 14:00:24,103 [INFO] [main_controller.py:_on_dashboard_success:216] - Tải dữ liệu biểu đồ Dashboard thành công.
+2026-05-22 14:00:24,173 [INFO] [stats_tab.py:update_charts:160] - Vẽ lại biểu đồ thống kê theo tháng: 2026-05
+2026-05-22 14:00:24,187 [DEBUG] [finance_service.py:get_all_transactions:179] - Gọi get_all_transactions()
+2026-05-22 14:00:24,188 [DEBUG] [database.py:get_connection:19] - Đang kết nối tới SQLite Database: d:\Desktop\finance_manager\data\finance.db
+2026-05-22 14:00:24,188 [DEBUG] [database.py:get_connection:22] - Kết nối SQLite thành công.
+2026-05-22 14:00:24,191 [DEBUG] [database.py:db_session:50] - Đã đóng kết nối Database an toàn qua db_session.
+2026-05-22 14:00:24,193 [DEBUG] [finance_service.py:get_all_transactions:187] - Kết quả get_all_transactions(): Lấy ra 1001 giao dịch.
+2026-05-22 14:00:24,237 [DEBUG] [main_controller.py:get_usage:330] - Lấy bảng ngân sách sử dụng tháng 2026-05
+2026-05-22 14:00:24,237 [DEBUG] [finance_service.py:get_usage:433] - Gọi get_usage(month='2026-05')
+2026-05-22 14:00:24,237 [DEBUG] [finance_service.py:get_all_budgets:336] - Gọi get_all_budgets(month='2026-05')
+2026-05-22 14:00:24,237 [DEBUG] [database.py:get_connection:19] - Đang kết nối tới SQLite Database: d:\Desktop\finance_manager\data\finance.db
+2026-05-22 14:00:24,237 [DEBUG] [database.py:get_connection:22] - Kết nối SQLite thành công.
+2026-05-22 14:00:24,238 [DEBUG] [database.py:db_session:50] - Đã đóng kết nối Database an toàn qua db_session.
+2026-05-22 14:00:24,238 [DEBUG] [finance_service.py:get_all_budgets:346] - Kết quả get_all_budgets(): Tìm thấy 0 hạn mức.
+2026-05-22 14:00:24,238 [DEBUG] [finance_service.py:get_spent_by_category:413] - Gọi get_spent_by_category(month='2026-05')
+2026-05-22 14:00:24,238 [DEBUG] [database.py:get_connection:19] - Đang kết nối tới SQLite Database: d:\Desktop\finance_manager\data\finance.db
+2026-05-22 14:00:24,238 [DEBUG] [database.py:get_connection:22] - Kết nối SQLite thành công.
+2026-05-22 14:00:24,239 [DEBUG] [database.py:db_session:50] - Đã đóng kết nối Database an toàn qua db_session.
+2026-05-22 14:00:24,239 [DEBUG] [finance_service.py:get_spent_by_category:426] - Kết quả get_spent_by_category(): {'Di chuyển': 1680000.0, 'Giải trí': 10468000.0, 'Khác': 7105000.0, 'Tiền thuê': 33731000.0, 'Ăn uống': 1990000.0}
+2026-05-22 14:00:24,239 [DEBUG] [finance_service.py:get_usage:465] - Lấy biểu đồ sử dụng ngân sách tháng 2026-05 thành công. Số danh mục: 0
+2026-05-22 14:01:02,082 [DEBUG] [main_controller.py:check_alerts:338] - Kiểm tra cảnh báo hạn mức: month='2026-05', category=None
+2026-05-22 14:01:02,083 [DEBUG] [finance_service.py:check_alerts:472] - Gọi check_alerts(month='2026-05', category=None)
+2026-05-22 14:01:02,083 [DEBUG] [finance_service.py:get_usage:433] - Gọi get_usage(month='2026-05')
+2026-05-22 14:01:02,083 [DEBUG] [finance_service.py:get_all_budgets:336] - Gọi get_all_budgets(month='2026-05')
+2026-05-22 14:01:02,083 [DEBUG] [database.py:get_connection:19] - Đang kết nối tới SQLite Database: d:\Desktop\finance_manager\data\finance.db
+2026-05-22 14:01:02,084 [DEBUG] [database.py:get_connection:22] - Kết nối SQLite thành công.
+2026-05-22 14:01:02,084 [DEBUG] [database.py:db_session:50] - Đã đóng kết nối Database an toàn qua db_session.
+2026-05-22 14:01:02,085 [DEBUG] [finance_service.py:get_all_budgets:346] - Kết quả get_all_budgets(): Tìm thấy 0 hạn mức.
+2026-05-22 14:01:02,085 [DEBUG] [finance_service.py:get_spent_by_category:413] - Gọi get_spent_by_category(month='2026-05')
+2026-05-22 14:01:02,085 [DEBUG] [database.py:get_connection:19] - Đang kết nối tới SQLite Database: d:\Desktop\finance_manager\data\finance.db
+2026-05-22 14:01:02,086 [DEBUG] [database.py:get_connection:22] - Kết nối SQLite thành công.
+2026-05-22 14:01:02,087 [DEBUG] [database.py:db_session:50] - Đã đóng kết nối Database an toàn qua db_session.
+2026-05-22 14:01:02,088 [DEBUG] [finance_service.py:get_spent_by_category:426] - Kết quả get_spent_by_category(): {'Di chuyển': 1680000.0, 'Giải trí': 10468000.0, 'Khác': 7105000.0, 'Tiền thuê': 33731000.0, 'Ăn uống': 1990000.0}
+2026-05-22 14:01:02,088 [DEBUG] [finance_service.py:get_usage:465] - Lấy biểu đồ sử dụng ngân sách tháng 2026-05 thành công. Số danh mục: 0
+2026-05-22 14:01:02,088 [DEBUG] [finance_service.py:check_alerts:481] - Kết quả check_alerts(): Có 0 cảnh báo vượt/sắp vượt hạn mức.
+2026-05-22 14:01:02,110 [DEBUG] [main_controller.py:get_usage:330] - Lấy bảng ngân sách sử dụng tháng 2026-05
+2026-05-22 14:01:02,110 [DEBUG] [finance_service.py:get_usage:433] - Gọi get_usage(month='2026-05')
+2026-05-22 14:01:02,110 [DEBUG] [finance_service.py:get_all_budgets:336] - Gọi get_all_budgets(month='2026-05')
+2026-05-22 14:01:02,110 [DEBUG] [database.py:get_connection:19] - Đang kết nối tới SQLite Database: d:\Desktop\finance_manager\data\finance.db
+2026-05-22 14:01:02,111 [DEBUG] [database.py:get_connection:22] - Kết nối SQLite thành công.
+2026-05-22 14:01:02,111 [DEBUG] [database.py:db_session:50] - Đã đóng kết nối Database an toàn qua db_session.
+2026-05-22 14:01:02,111 [DEBUG] [finance_service.py:get_all_budgets:346] - Kết quả get_all_budgets(): Tìm thấy 0 hạn mức.
+2026-05-22 14:01:02,111 [DEBUG] [finance_service.py:get_spent_by_category:413] - Gọi get_spent_by_category(month='2026-05')
+2026-05-22 14:01:02,111 [DEBUG] [database.py:get_connection:19] - Đang kết nối tới SQLite Database: d:\Desktop\finance_manager\data\finance.db
+2026-05-22 14:01:02,111 [DEBUG] [database.py:get_connection:22] - Kết nối SQLite thành công.
+2026-05-22 14:01:02,112 [DEBUG] [database.py:db_session:50] - Đã đóng kết nối Database an toàn qua db_session.
+2026-05-22 14:01:02,112 [DEBUG] [finance_service.py:get_spent_by_category:426] - Kết quả get_spent_by_category(): {'Di chuyển': 1680000.0, 'Giải trí': 10468000.0, 'Khác': 7105000.0, 'Tiền thuê': 33731000.0, 'Ăn uống': 1990000.0}
+2026-05-22 14:01:02,112 [DEBUG] [finance_service.py:get_usage:465] - Lấy biểu đồ sử dụng ngân sách tháng 2026-05 thành công. Số danh mục: 0
+2026-05-22 14:01:02,514 [DEBUG] [main_controller.py:get_savings_goal:364] - Lấy hạn mức mục tiêu tiết kiệm tháng 2026-05
+2026-05-22 14:01:02,514 [DEBUG] [finance_service.py:get_savings_goal:509] - Gọi get_savings_goal(month='2026-05')
+2026-05-22 14:01:02,514 [DEBUG] [database.py:get_connection:19] - Đang kết nối tới SQLite Database: d:\Desktop\finance_manager\data\finance.db
+2026-05-22 14:01:02,515 [DEBUG] [database.py:get_connection:22] - Kết nối SQLite thành công.
+2026-05-22 14:01:02,515 [DEBUG] [database.py:db_session:50] - Đã đóng kết nối Database an toàn qua db_session.
+2026-05-22 14:01:02,515 [DEBUG] [finance_service.py:get_savings_goal:516] - Kết quả get_savings_goal(): Mục tiêu=10000000.0 ₫
+2026-05-22 14:01:02,522 [DEBUG] [main_controller.py:get_savings_progress:356] - Lấy tiến độ tiết kiệm tháng 2026-05
+2026-05-22 14:01:02,522 [DEBUG] [finance_service.py:get_savings_progress:523] - Gọi get_savings_progress(month='2026-05')
+2026-05-22 14:01:02,522 [DEBUG] [database.py:get_connection:19] - Đang kết nối tới SQLite Database: d:\Desktop\finance_manager\data\finance.db
+2026-05-22 14:01:02,522 [DEBUG] [database.py:get_connection:22] - Kết nối SQLite thành công.
+2026-05-22 14:01:02,523 [DEBUG] [database.py:db_session:50] - Đã đóng kết nối Database an toàn qua db_session.
+2026-05-22 14:01:02,523 [DEBUG] [finance_service.py:get_savings_goal:509] - Gọi get_savings_goal(month='2026-05')
+2026-05-22 14:01:02,524 [DEBUG] [database.py:get_connection:19] - Đang kết nối tới SQLite Database: d:\Desktop\finance_manager\data\finance.db
+2026-05-22 14:01:02,524 [DEBUG] [database.py:get_connection:22] - Kết nối SQLite thành công.
+2026-05-22 14:01:02,524 [DEBUG] [database.py:db_session:50] - Đã đóng kết nối Database an toàn qua db_session.
+2026-05-22 14:01:02,524 [DEBUG] [finance_service.py:get_savings_goal:516] - Kết quả get_savings_goal(): Mục tiêu=10000000.0 ₫
+2026-05-22 14:01:02,524 [DEBUG] [finance_service.py:get_savings_progress:567] - Tính toán tiến độ tiết kiệm thành công: {'goal': 10000000.0, 'total_income': 128436000.0, 'total_expense': 54974000.0, 'actual_saving': 73462000.0, 'gap': 63462000.0, 'pct_achieved': 734.62, 'status': '🎉 Đạt mục tiêu'}
+2026-05-22 14:01:02,921 [DEBUG] [main_controller.py:check_alerts:338] - Kiểm tra cảnh báo hạn mức: month='2026-05', category=None
+2026-05-22 14:01:02,921 [DEBUG] [finance_service.py:check_alerts:472] - Gọi check_alerts(month='2026-05', category=None)
+2026-05-22 14:01:02,921 [DEBUG] [finance_service.py:get_usage:433] - Gọi get_usage(month='2026-05')
+2026-05-22 14:01:02,921 [DEBUG] [finance_service.py:get_all_budgets:336] - Gọi get_all_budgets(month='2026-05')
+2026-05-22 14:01:02,922 [DEBUG] [database.py:get_connection:19] - Đang kết nối tới SQLite Database: d:\Desktop\finance_manager\data\finance.db
+2026-05-22 14:01:02,922 [DEBUG] [database.py:get_connection:22] - Kết nối SQLite thành công.
+2026-05-22 14:01:02,922 [DEBUG] [database.py:db_session:50] - Đã đóng kết nối Database an toàn qua db_session.
+2026-05-22 14:01:02,922 [DEBUG] [finance_service.py:get_all_budgets:346] - Kết quả get_all_budgets(): Tìm thấy 0 hạn mức.
+2026-05-22 14:01:02,922 [DEBUG] [finance_service.py:get_spent_by_category:413] - Gọi get_spent_by_category(month='2026-05')
+2026-05-22 14:01:02,923 [DEBUG] [database.py:get_connection:19] - Đang kết nối tới SQLite Database: d:\Desktop\finance_manager\data\finance.db
+2026-05-22 14:01:02,923 [DEBUG] [database.py:get_connection:22] - Kết nối SQLite thành công.
+2026-05-22 14:01:02,924 [DEBUG] [database.py:db_session:50] - Đã đóng kết nối Database an toàn qua db_session.
+2026-05-22 14:01:02,924 [DEBUG] [finance_service.py:get_spent_by_category:426] - Kết quả get_spent_by_category(): {'Di chuyển': 1680000.0, 'Giải trí': 10468000.0, 'Khác': 7105000.0, 'Tiền thuê': 33731000.0, 'Ăn uống': 1990000.0}
+2026-05-22 14:01:02,924 [DEBUG] [finance_service.py:get_usage:465] - Lấy biểu đồ sử dụng ngân sách tháng 2026-05 thành công. Số danh mục: 0
+2026-05-22 14:01:02,924 [DEBUG] [finance_service.py:check_alerts:481] - Kết quả check_alerts(): Có 0 cảnh báo vượt/sắp vượt hạn mức.
+2026-05-22 14:01:02,941 [DEBUG] [main_controller.py:get_usage:330] - Lấy bảng ngân sách sử dụng tháng 2026-05
+2026-05-22 14:01:02,941 [DEBUG] [finance_service.py:get_usage:433] - Gọi get_usage(month='2026-05')
+2026-05-22 14:01:02,941 [DEBUG] [finance_service.py:get_all_budgets:336] - Gọi get_all_budgets(month='2026-05')
+2026-05-22 14:01:02,942 [DEBUG] [database.py:get_connection:19] - Đang kết nối tới SQLite Database: d:\Desktop\finance_manager\data\finance.db
+2026-05-22 14:01:02,942 [DEBUG] [database.py:get_connection:22] - Kết nối SQLite thành công.
+2026-05-22 14:01:02,942 [DEBUG] [database.py:db_session:50] - Đã đóng kết nối Database an toàn qua db_session.
+2026-05-22 14:01:02,942 [DEBUG] [finance_service.py:get_all_budgets:346] - Kết quả get_all_budgets(): Tìm thấy 0 hạn mức.
+2026-05-22 14:01:02,943 [DEBUG] [finance_service.py:get_spent_by_category:413] - Gọi get_spent_by_category(month='2026-05')
+2026-05-22 14:01:02,943 [DEBUG] [database.py:get_connection:19] - Đang kết nối tới SQLite Database: d:\Desktop\finance_manager\data\finance.db
+2026-05-22 14:01:02,943 [DEBUG] [database.py:get_connection:22] - Kết nối SQLite thành công.
+2026-05-22 14:01:02,944 [DEBUG] [database.py:db_session:50] - Đã đóng kết nối Database an toàn qua db_session.
+2026-05-22 14:01:02,944 [DEBUG] [finance_service.py:get_spent_by_category:426] - Kết quả get_spent_by_category(): {'Di chuyển': 1680000.0, 'Giải trí': 10468000.0, 'Khác': 7105000.0, 'Tiền thuê': 33731000.0, 'Ăn uống': 1990000.0}
+2026-05-22 14:01:02,944 [DEBUG] [finance_service.py:get_usage:465] - Lấy biểu đồ sử dụng ngân sách tháng 2026-05 thành công. Số danh mục: 0
+2026-05-22 14:01:03,232 [DEBUG] [main_controller.py:get_usage:330] - Lấy bảng ngân sách sử dụng tháng 2026-05
+2026-05-22 14:01:03,232 [DEBUG] [finance_service.py:get_usage:433] - Gọi get_usage(month='2026-05')
+2026-05-22 14:01:03,232 [DEBUG] [finance_service.py:get_all_budgets:336] - Gọi get_all_budgets(month='2026-05')
+2026-05-22 14:01:03,233 [DEBUG] [database.py:get_connection:19] - Đang kết nối tới SQLite Database: d:\Desktop\finance_manager\data\finance.db
+2026-05-22 14:01:03,233 [DEBUG] [database.py:get_connection:22] - Kết nối SQLite thành công.
+2026-05-22 14:01:03,234 [DEBUG] [database.py:db_session:50] - Đã đóng kết nối Database an toàn qua db_session.
+2026-05-22 14:01:03,234 [DEBUG] [finance_service.py:get_all_budgets:346] - Kết quả get_all_budgets(): Tìm thấy 0 hạn mức.
+2026-05-22 14:01:03,234 [DEBUG] [finance_service.py:get_spent_by_category:413] - Gọi get_spent_by_category(month='2026-05')
+2026-05-22 14:01:03,235 [DEBUG] [database.py:get_connection:19] - Đang kết nối tới SQLite Database: d:\Desktop\finance_manager\data\finance.db
+2026-05-22 14:01:03,235 [DEBUG] [database.py:get_connection:22] - Kết nối SQLite thành công.
+2026-05-22 14:01:03,237 [DEBUG] [database.py:db_session:50] - Đã đóng kết nối Database an toàn qua db_session.
+2026-05-22 14:01:03,237 [DEBUG] [finance_service.py:get_spent_by_category:426] - Kết quả get_spent_by_category(): {'Di chuyển': 1680000.0, 'Giải trí': 10468000.0, 'Khác': 7105000.0, 'Tiền thuê': 33731000.0, 'Ăn uống': 1990000.0}
+2026-05-22 14:01:03,237 [DEBUG] [finance_service.py:get_usage:465] - Lấy biểu đồ sử dụng ngân sách tháng 2026-05 thành công. Số danh mục: 0
+2026-05-22 14:01:03,246 [DEBUG] [main_controller.py:get_categories:247] - Gọi get_categories() từ View.
+2026-05-22 14:01:03,246 [DEBUG] [finance_service.py:get_categories:23] - Gọi get_categories()
+2026-05-22 14:01:03,246 [DEBUG] [database.py:get_connection:19] - Đang kết nối tới SQLite Database: d:\Desktop\finance_manager\data\finance.db
+2026-05-22 14:01:03,246 [DEBUG] [database.py:get_connection:22] - Kết nối SQLite thành công.
+2026-05-22 14:01:03,247 [DEBUG] [database.py:db_session:50] - Đã đóng kết nối Database an toàn qua db_session.
+2026-05-22 14:01:03,247 [DEBUG] [finance_service.py:get_categories:30] - Kết quả get_categories(): Lấy ra 7 danh mục.
+2026-05-22 14:01:03,284 [DEBUG] [finance_service.py:get_budget:319] - Gọi get_budget(category='Tiền lương', month='2026-05')
+2026-05-22 14:01:03,285 [DEBUG] [database.py:get_connection:19] - Đang kết nối tới SQLite Database: d:\Desktop\finance_manager\data\finance.db
+2026-05-22 14:01:03,285 [DEBUG] [database.py:get_connection:22] - Kết nối SQLite thành công.
+2026-05-22 14:01:03,285 [DEBUG] [database.py:db_session:50] - Đã đóng kết nối Database an toàn qua db_session.
+2026-05-22 14:01:03,285 [DEBUG] [finance_service.py:get_budget:329] - Kết quả get_budget(): Hạn mức=None
+2026-05-22 14:01:03,656 [INFO] [main_controller.py:refresh_dashboard:202] - Yêu cầu cập nhật biểu đồ Dashboard hệ thống.
+2026-05-22 14:01:03,992 [DEBUG] [finance_service.py:get_expenses_by_category:194] - Gọi get_expenses_by_category()
+2026-05-22 14:01:03,992 [DEBUG] [finance_service.py:get_all_transactions:179] - Gọi get_all_transactions()
+2026-05-22 14:01:03,992 [DEBUG] [database.py:get_connection:19] - Đang kết nối tới SQLite Database: d:\Desktop\finance_manager\data\finance.db
+2026-05-22 14:01:03,993 [DEBUG] [database.py:get_connection:22] - Kết nối SQLite thành công.
+2026-05-22 14:01:03,997 [DEBUG] [database.py:db_session:50] - Đã đóng kết nối Database an toàn qua db_session.
+2026-05-22 14:01:03,998 [DEBUG] [finance_service.py:get_all_transactions:187] - Kết quả get_all_transactions(): Lấy ra 1001 giao dịch.
+2026-05-22 14:01:04,000 [DEBUG] [finance_service.py:get_expenses_by_category:207] - Tính cơ cấu chi tiêu thành công. Số nhóm chi tiêu: 5
+2026-05-22 14:01:04,001 [DEBUG] [finance_service.py:get_spending_trend:214] - Gọi get_spending_trend() - chạy biểu đồ xu hướng chi tiêu
+2026-05-22 14:01:04,001 [DEBUG] [finance_service.py:get_all_transactions:179] - Gọi get_all_transactions()
+2026-05-22 14:01:04,001 [DEBUG] [database.py:get_connection:19] - Đang kết nối tới SQLite Database: d:\Desktop\finance_manager\data\finance.db
+2026-05-22 14:01:04,001 [DEBUG] [database.py:get_connection:22] - Kết nối SQLite thành công.
+2026-05-22 14:01:04,005 [DEBUG] [database.py:db_session:50] - Đã đóng kết nối Database an toàn qua db_session.
+2026-05-22 14:01:04,006 [DEBUG] [finance_service.py:get_all_transactions:187] - Kết quả get_all_transactions(): Lấy ra 1001 giao dịch.
+2026-05-22 14:01:04,011 [DEBUG] [finance_service.py:get_spending_trend:232] - Tính toán xu hướng chi tiêu thành công. Số tháng: 6
+2026-05-22 14:01:04,014 [INFO] [main_controller.py:_on_dashboard_success:216] - Tải dữ liệu biểu đồ Dashboard thành công.
+2026-05-22 14:01:04,095 [INFO] [stats_tab.py:update_charts:160] - Vẽ lại biểu đồ thống kê theo tháng: 2026-05
+2026-05-22 14:01:04,115 [DEBUG] [finance_service.py:get_all_transactions:179] - Gọi get_all_transactions()
+2026-05-22 14:01:04,115 [DEBUG] [database.py:get_connection:19] - Đang kết nối tới SQLite Database: d:\Desktop\finance_manager\data\finance.db
+2026-05-22 14:01:04,115 [DEBUG] [database.py:get_connection:22] - Kết nối SQLite thành công.
+2026-05-22 14:01:04,123 [DEBUG] [database.py:db_session:50] - Đã đóng kết nối Database an toàn qua db_session.
+2026-05-22 14:01:04,126 [DEBUG] [finance_service.py:get_all_transactions:187] - Kết quả get_all_transactions(): Lấy ra 1001 giao dịch.
+2026-05-22 14:01:04,201 [DEBUG] [main_controller.py:get_usage:330] - Lấy bảng ngân sách sử dụng tháng 2026-05
+2026-05-22 14:01:04,201 [DEBUG] [finance_service.py:get_usage:433] - Gọi get_usage(month='2026-05')
+2026-05-22 14:01:04,201 [DEBUG] [finance_service.py:get_all_budgets:336] - Gọi get_all_budgets(month='2026-05')
+2026-05-22 14:01:04,202 [DEBUG] [database.py:get_connection:19] - Đang kết nối tới SQLite Database: d:\Desktop\finance_manager\data\finance.db
+2026-05-22 14:01:04,202 [DEBUG] [database.py:get_connection:22] - Kết nối SQLite thành công.
+2026-05-22 14:01:04,203 [DEBUG] [database.py:db_session:50] - Đã đóng kết nối Database an toàn qua db_session.
+2026-05-22 14:01:04,203 [DEBUG] [finance_service.py:get_all_budgets:346] - Kết quả get_all_budgets(): Tìm thấy 0 hạn mức.
+2026-05-22 14:01:04,203 [DEBUG] [finance_service.py:get_spent_by_category:413] - Gọi get_spent_by_category(month='2026-05')
+2026-05-22 14:01:04,204 [DEBUG] [database.py:get_connection:19] - Đang kết nối tới SQLite Database: d:\Desktop\finance_manager\data\finance.db
+2026-05-22 14:01:04,204 [DEBUG] [database.py:get_connection:22] - Kết nối SQLite thành công.
+2026-05-22 14:01:04,206 [DEBUG] [database.py:db_session:50] - Đã đóng kết nối Database an toàn qua db_session.
+2026-05-22 14:01:04,206 [DEBUG] [finance_service.py:get_spent_by_category:426] - Kết quả get_spent_by_category(): {'Di chuyển': 1680000.0, 'Giải trí': 10468000.0, 'Khác': 7105000.0, 'Tiền thuê': 33731000.0, 'Ăn uống': 1990000.0}
+2026-05-22 14:01:04,206 [DEBUG] [finance_service.py:get_usage:465] - Lấy biểu đồ sử dụng ngân sách tháng 2026-05 thành công. Số danh mục: 0
+2026-05-22 14:01:04,607 [DEBUG] [main_controller.py:check_alerts:338] - Kiểm tra cảnh báo hạn mức: month='2026-05', category=None
+2026-05-22 14:01:04,607 [DEBUG] [finance_service.py:check_alerts:472] - Gọi check_alerts(month='2026-05', category=None)
+2026-05-22 14:01:04,607 [DEBUG] [finance_service.py:get_usage:433] - Gọi get_usage(month='2026-05')
+2026-05-22 14:01:04,607 [DEBUG] [finance_service.py:get_all_budgets:336] - Gọi get_all_budgets(month='2026-05')
+2026-05-22 14:01:04,608 [DEBUG] [database.py:get_connection:19] - Đang kết nối tới SQLite Database: d:\Desktop\finance_manager\data\finance.db
+2026-05-22 14:01:04,608 [DEBUG] [database.py:get_connection:22] - Kết nối SQLite thành công.
+2026-05-22 14:01:04,608 [DEBUG] [database.py:db_session:50] - Đã đóng kết nối Database an toàn qua db_session.
+2026-05-22 14:01:04,608 [DEBUG] [finance_service.py:get_all_budgets:346] - Kết quả get_all_budgets(): Tìm thấy 0 hạn mức.
+2026-05-22 14:01:04,608 [DEBUG] [finance_service.py:get_spent_by_category:413] - Gọi get_spent_by_category(month='2026-05')
+2026-05-22 14:01:04,608 [DEBUG] [database.py:get_connection:19] - Đang kết nối tới SQLite Database: d:\Desktop\finance_manager\data\finance.db
+2026-05-22 14:01:04,608 [DEBUG] [database.py:get_connection:22] - Kết nối SQLite thành công.
+2026-05-22 14:01:04,609 [DEBUG] [database.py:db_session:50] - Đã đóng kết nối Database an toàn qua db_session.
+2026-05-22 14:01:04,609 [DEBUG] [finance_service.py:get_spent_by_category:426] - Kết quả get_spent_by_category(): {'Di chuyển': 1680000.0, 'Giải trí': 10468000.0, 'Khác': 7105000.0, 'Tiền thuê': 33731000.0, 'Ăn uống': 1990000.0}
+2026-05-22 14:01:04,609 [DEBUG] [finance_service.py:get_usage:465] - Lấy biểu đồ sử dụng ngân sách tháng 2026-05 thành công. Số danh mục: 0
+2026-05-22 14:01:04,609 [DEBUG] [finance_service.py:check_alerts:481] - Kết quả check_alerts(): Có 0 cảnh báo vượt/sắp vượt hạn mức.
+2026-05-22 14:01:04,621 [DEBUG] [main_controller.py:get_usage:330] - Lấy bảng ngân sách sử dụng tháng 2026-05
+2026-05-22 14:01:04,621 [DEBUG] [finance_service.py:get_usage:433] - Gọi get_usage(month='2026-05')
+2026-05-22 14:01:04,622 [DEBUG] [finance_service.py:get_all_budgets:336] - Gọi get_all_budgets(month='2026-05')
+2026-05-22 14:01:04,622 [DEBUG] [database.py:get_connection:19] - Đang kết nối tới SQLite Database: d:\Desktop\finance_manager\data\finance.db
+2026-05-22 14:01:04,622 [DEBUG] [database.py:get_connection:22] - Kết nối SQLite thành công.
+2026-05-22 14:01:04,622 [DEBUG] [database.py:db_session:50] - Đã đóng kết nối Database an toàn qua db_session.
+2026-05-22 14:01:04,622 [DEBUG] [finance_service.py:get_all_budgets:346] - Kết quả get_all_budgets(): Tìm thấy 0 hạn mức.
+2026-05-22 14:01:04,622 [DEBUG] [finance_service.py:get_spent_by_category:413] - Gọi get_spent_by_category(month='2026-05')
+2026-05-22 14:01:04,623 [DEBUG] [database.py:get_connection:19] - Đang kết nối tới SQLite Database: d:\Desktop\finance_manager\data\finance.db
+2026-05-22 14:01:04,623 [DEBUG] [database.py:get_connection:22] - Kết nối SQLite thành công.
+2026-05-22 14:01:04,623 [DEBUG] [database.py:db_session:50] - Đã đóng kết nối Database an toàn qua db_session.
+2026-05-22 14:01:04,623 [DEBUG] [finance_service.py:get_spent_by_category:426] - Kết quả get_spent_by_category(): {'Di chuyển': 1680000.0, 'Giải trí': 10468000.0, 'Khác': 7105000.0, 'Tiền thuê': 33731000.0, 'Ăn uống': 1990000.0}
+2026-05-22 14:01:04,624 [DEBUG] [finance_service.py:get_usage:465] - Lấy biểu đồ sử dụng ngân sách tháng 2026-05 thành công. Số danh mục: 0
+2026-05-22 14:01:04,989 [DEBUG] [main_controller.py:get_savings_goal:364] - Lấy hạn mức mục tiêu tiết kiệm tháng 2026-05
+2026-05-22 14:01:04,990 [DEBUG] [finance_service.py:get_savings_goal:509] - Gọi get_savings_goal(month='2026-05')
+2026-05-22 14:01:04,990 [DEBUG] [database.py:get_connection:19] - Đang kết nối tới SQLite Database: d:\Desktop\finance_manager\data\finance.db
+2026-05-22 14:01:04,990 [DEBUG] [database.py:get_connection:22] - Kết nối SQLite thành công.
+2026-05-22 14:01:04,991 [DEBUG] [database.py:db_session:50] - Đã đóng kết nối Database an toàn qua db_session.
+2026-05-22 14:01:04,991 [DEBUG] [finance_service.py:get_savings_goal:516] - Kết quả get_savings_goal(): Mục tiêu=10000000.0 ₫
+2026-05-22 14:01:04,997 [DEBUG] [main_controller.py:get_savings_progress:356] - Lấy tiến độ tiết kiệm tháng 2026-05
+2026-05-22 14:01:04,997 [DEBUG] [finance_service.py:get_savings_progress:523] - Gọi get_savings_progress(month='2026-05')
+2026-05-22 14:01:04,998 [DEBUG] [database.py:get_connection:19] - Đang kết nối tới SQLite Database: d:\Desktop\finance_manager\data\finance.db
+2026-05-22 14:01:04,998 [DEBUG] [database.py:get_connection:22] - Kết nối SQLite thành công.
+2026-05-22 14:01:04,999 [DEBUG] [database.py:db_session:50] - Đã đóng kết nối Database an toàn qua db_session.
+2026-05-22 14:01:04,999 [DEBUG] [finance_service.py:get_savings_goal:509] - Gọi get_savings_goal(month='2026-05')
+2026-05-22 14:01:04,999 [DEBUG] [database.py:get_connection:19] - Đang kết nối tới SQLite Database: d:\Desktop\finance_manager\data\finance.db
+2026-05-22 14:01:04,999 [DEBUG] [database.py:get_connection:22] - Kết nối SQLite thành công.
+2026-05-22 14:01:04,999 [DEBUG] [database.py:db_session:50] - Đã đóng kết nối Database an toàn qua db_session.
+2026-05-22 14:01:04,999 [DEBUG] [finance_service.py:get_savings_goal:516] - Kết quả get_savings_goal(): Mục tiêu=10000000.0 ₫
+2026-05-22 14:01:05,000 [DEBUG] [finance_service.py:get_savings_progress:567] - Tính toán tiến độ tiết kiệm thành công: {'goal': 10000000.0, 'total_income': 128436000.0, 'total_expense': 54974000.0, 'actual_saving': 73462000.0, 'gap': 63462000.0, 'pct_achieved': 734.62, 'status': '🎉 Đạt mục tiêu'}
+2026-05-22 14:01:05,784 [DEBUG] [main_controller.py:check_alerts:338] - Kiểm tra cảnh báo hạn mức: month='2026-05', category=None
+2026-05-22 14:01:05,784 [DEBUG] [finance_service.py:check_alerts:472] - Gọi check_alerts(month='2026-05', category=None)
+2026-05-22 14:01:05,785 [DEBUG] [finance_service.py:get_usage:433] - Gọi get_usage(month='2026-05')
+2026-05-22 14:01:05,785 [DEBUG] [finance_service.py:get_all_budgets:336] - Gọi get_all_budgets(month='2026-05')
+2026-05-22 14:01:05,785 [DEBUG] [database.py:get_connection:19] - Đang kết nối tới SQLite Database: d:\Desktop\finance_manager\data\finance.db
+2026-05-22 14:01:05,786 [DEBUG] [database.py:get_connection:22] - Kết nối SQLite thành công.
+2026-05-22 14:01:05,787 [DEBUG] [database.py:db_session:50] - Đã đóng kết nối Database an toàn qua db_session.
+2026-05-22 14:01:05,787 [DEBUG] [finance_service.py:get_all_budgets:346] - Kết quả get_all_budgets(): Tìm thấy 0 hạn mức.
+2026-05-22 14:01:05,787 [DEBUG] [finance_service.py:get_spent_by_category:413] - Gọi get_spent_by_category(month='2026-05')
+2026-05-22 14:01:05,787 [DEBUG] [database.py:get_connection:19] - Đang kết nối tới SQLite Database: d:\Desktop\finance_manager\data\finance.db
+2026-05-22 14:01:05,788 [DEBUG] [database.py:get_connection:22] - Kết nối SQLite thành công.
+2026-05-22 14:01:05,789 [DEBUG] [database.py:db_session:50] - Đã đóng kết nối Database an toàn qua db_session.
+2026-05-22 14:01:05,789 [DEBUG] [finance_service.py:get_spent_by_category:426] - Kết quả get_spent_by_category(): {'Di chuyển': 1680000.0, 'Giải trí': 10468000.0, 'Khác': 7105000.0, 'Tiền thuê': 33731000.0, 'Ăn uống': 1990000.0}
+2026-05-22 14:01:05,790 [DEBUG] [finance_service.py:get_usage:465] - Lấy biểu đồ sử dụng ngân sách tháng 2026-05 thành công. Số danh mục: 0
+2026-05-22 14:01:05,790 [DEBUG] [finance_service.py:check_alerts:481] - Kết quả check_alerts(): Có 0 cảnh báo vượt/sắp vượt hạn mức.
+2026-05-22 14:01:05,808 [DEBUG] [main_controller.py:get_usage:330] - Lấy bảng ngân sách sử dụng tháng 2026-05
+2026-05-22 14:01:05,808 [DEBUG] [finance_service.py:get_usage:433] - Gọi get_usage(month='2026-05')
+2026-05-22 14:01:05,808 [DEBUG] [finance_service.py:get_all_budgets:336] - Gọi get_all_budgets(month='2026-05')
+2026-05-22 14:01:05,809 [DEBUG] [database.py:get_connection:19] - Đang kết nối tới SQLite Database: d:\Desktop\finance_manager\data\finance.db
+2026-05-22 14:01:05,809 [DEBUG] [database.py:get_connection:22] - Kết nối SQLite thành công.
+2026-05-22 14:01:05,810 [DEBUG] [database.py:db_session:50] - Đã đóng kết nối Database an toàn qua db_session.
+2026-05-22 14:01:05,810 [DEBUG] [finance_service.py:get_all_budgets:346] - Kết quả get_all_budgets(): Tìm thấy 0 hạn mức.
+2026-05-22 14:01:05,810 [DEBUG] [finance_service.py:get_spent_by_category:413] - Gọi get_spent_by_category(month='2026-05')
+2026-05-22 14:01:05,811 [DEBUG] [database.py:get_connection:19] - Đang kết nối tới SQLite Database: d:\Desktop\finance_manager\data\finance.db
+2026-05-22 14:01:05,811 [DEBUG] [database.py:get_connection:22] - Kết nối SQLite thành công.
+2026-05-22 14:01:05,812 [DEBUG] [database.py:db_session:50] - Đã đóng kết nối Database an toàn qua db_session.
+2026-05-22 14:01:05,813 [DEBUG] [finance_service.py:get_spent_by_category:426] - Kết quả get_spent_by_category(): {'Di chuyển': 1680000.0, 'Giải trí': 10468000.0, 'Khác': 7105000.0, 'Tiền thuê': 33731000.0, 'Ăn uống': 1990000.0}
+2026-05-22 14:01:05,813 [DEBUG] [finance_service.py:get_usage:465] - Lấy biểu đồ sử dụng ngân sách tháng 2026-05 thành công. Số danh mục: 0
+2026-05-22 14:01:07,276 [INFO] [dashboard_window.py:_on_window_destroy:162] - Giải phóng tài nguyên biểu đồ của DashboardWindow và các Tabs con
+2026-05-22 14:01:07,276 [INFO] [stats_tab.py:cleanup:574] - Giải phóng tài nguyên biểu đồ của StatsTab
+2026-05-22 14:01:07,277 [INFO] [budget_tab.py:cleanup:504] - Giải phóng tài nguyên biểu đồ của BudgetTab
+2026-05-22 14:01:07,277 [INFO] [alerts_tab.py:cleanup:230] - Giải phóng tài nguyên biểu đồ của AlertsTab
+2026-05-22 14:01:07,277 [INFO] [savings_tab.py:cleanup:345] - Giải phóng tài nguyên biểu đồ của SavingsTab
+2026-05-22 14:01:11,764 [INFO] [time_filter_dropdown.py:apply_filter:372] - Áp dụng lọc Xem theo thời gian: Tất cả
+2026-05-22 14:01:11,830 [INFO] [main_window.py:apply_filters:330] - Bắt đầu thực hiện tìm kiếm / lọc giao dịch...
+2026-05-22 14:01:11,913 [DEBUG] [main_window.py:task:359] - Đang chạy thread lọc dữ liệu ngầm. Từ khóa: '', Loại: 'Tất cả', Số lượng thô: 1001
+2026-05-22 14:01:11,927 [DEBUG] [main_window.py:task:410] - Đang sắp xếp ngầm danh sách đã lọc theo: 'Thời gian' (desc)
+2026-05-22 14:01:12,284 [DEBUG] [main_window.py:task:427] - Thread lọc ngầm hoàn tất thành công. Số kết quả: 1001
+2026-05-22 14:01:12,825 [INFO] [main_window.py:_on_filter_success:444] - Đã cập nhật kết quả lọc lên giao diện. Tìm thấy 1001 bản ghi.
+2026-05-22 14:01:23,246 [INFO] [main_window.py:apply_filters:330] - Bắt đầu thực hiện tìm kiếm / lọc giao dịch...
+2026-05-22 14:01:23,543 [DEBUG] [main_window.py:task:359] - Đang chạy thread lọc dữ liệu ngầm. Từ khóa: '', Loại: 'Chi tiêu', Số lượng thô: 1001
+2026-05-22 14:01:23,548 [DEBUG] [main_window.py:task:410] - Đang sắp xếp ngầm danh sách đã lọc theo: 'Thời gian' (desc)
+2026-05-22 14:01:23,904 [DEBUG] [main_window.py:task:427] - Thread lọc ngầm hoàn tất thành công. Số kết quả: 794
+2026-05-22 14:01:24,346 [INFO] [main_window.py:_on_filter_success:444] - Đã cập nhật kết quả lọc lên giao diện. Tìm thấy 794 bản ghi.
+2026-05-22 14:01:31,011 [INFO] [time_filter_dropdown.py:apply_filter:372] - Áp dụng lọc Xem theo thời gian: Tất cả
+2026-05-22 14:01:31,095 [INFO] [main_window.py:apply_filters:330] - Bắt đầu thực hiện tìm kiếm / lọc giao dịch...
+2026-05-22 14:01:31,412 [DEBUG] [main_window.py:task:359] - Đang chạy thread lọc dữ liệu ngầm. Từ khóa: '', Loại: 'Chi tiêu', Số lượng thô: 1001
+2026-05-22 14:01:31,416 [DEBUG] [main_window.py:task:410] - Đang sắp xếp ngầm danh sách đã lọc theo: 'Thời gian' (desc)
+2026-05-22 14:01:31,772 [DEBUG] [main_window.py:task:427] - Thread lọc ngầm hoàn tất thành công. Số kết quả: 794
+2026-05-22 14:01:32,311 [INFO] [main_window.py:_on_filter_success:444] - Đã cập nhật kết quả lọc lên giao diện. Tìm thấy 794 bản ghi.
+2026-05-22 14:01:35,923 [DEBUG] [finance_service.py:get_all_transactions:179] - Gọi get_all_transactions()
+2026-05-22 14:01:35,924 [DEBUG] [database.py:get_connection:19] - Đang kết nối tới SQLite Database: d:\Desktop\finance_manager\data\finance.db
+2026-05-22 14:01:35,924 [DEBUG] [database.py:get_connection:22] - Kết nối SQLite thành công.
+2026-05-22 14:01:35,931 [DEBUG] [database.py:db_session:50] - Đã đóng kết nối Database an toàn qua db_session.
+2026-05-22 14:01:35,934 [DEBUG] [finance_service.py:get_all_transactions:187] - Kết quả get_all_transactions(): Lấy ra 1001 giao dịch.
+2026-05-22 14:01:36,328 [INFO] [main_controller.py:refresh_dashboard:202] - Yêu cầu cập nhật biểu đồ Dashboard hệ thống.
+2026-05-22 14:01:36,920 [DEBUG] [finance_service.py:get_expenses_by_category:194] - Gọi get_expenses_by_category()
+2026-05-22 14:01:36,920 [DEBUG] [finance_service.py:get_all_transactions:179] - Gọi get_all_transactions()
+2026-05-22 14:01:36,920 [DEBUG] [database.py:get_connection:19] - Đang kết nối tới SQLite Database: d:\Desktop\finance_manager\data\finance.db
+2026-05-22 14:01:36,921 [DEBUG] [database.py:get_connection:22] - Kết nối SQLite thành công.
+2026-05-22 14:01:36,924 [DEBUG] [database.py:db_session:50] - Đã đóng kết nối Database an toàn qua db_session.
+2026-05-22 14:01:36,925 [DEBUG] [finance_service.py:get_all_transactions:187] - Kết quả get_all_transactions(): Lấy ra 1001 giao dịch.
+2026-05-22 14:01:36,927 [DEBUG] [finance_service.py:get_expenses_by_category:207] - Tính cơ cấu chi tiêu thành công. Số nhóm chi tiêu: 5
+2026-05-22 14:01:36,927 [DEBUG] [finance_service.py:get_spending_trend:214] - Gọi get_spending_trend() - chạy biểu đồ xu hướng chi tiêu
+2026-05-22 14:01:36,927 [DEBUG] [finance_service.py:get_all_transactions:179] - Gọi get_all_transactions()
+2026-05-22 14:01:36,927 [DEBUG] [database.py:get_connection:19] - Đang kết nối tới SQLite Database: d:\Desktop\finance_manager\data\finance.db
+2026-05-22 14:01:36,928 [DEBUG] [database.py:get_connection:22] - Kết nối SQLite thành công.
+2026-05-22 14:01:36,931 [DEBUG] [database.py:db_session:50] - Đã đóng kết nối Database an toàn qua db_session.
+2026-05-22 14:01:36,933 [DEBUG] [finance_service.py:get_all_transactions:187] - Kết quả get_all_transactions(): Lấy ra 1001 giao dịch.
+2026-05-22 14:01:36,936 [DEBUG] [finance_service.py:get_spending_trend:232] - Tính toán xu hướng chi tiêu thành công. Số tháng: 6
+2026-05-22 14:01:36,943 [INFO] [main_controller.py:_on_dashboard_success:216] - Tải dữ liệu biểu đồ Dashboard thành công.
+2026-05-22 14:01:37,312 [INFO] [stats_tab.py:update_charts:160] - Vẽ lại biểu đồ thống kê theo tháng: 2026-05
+2026-05-22 14:01:37,330 [DEBUG] [finance_service.py:get_all_transactions:179] - Gọi get_all_transactions()
+2026-05-22 14:01:37,331 [DEBUG] [database.py:get_connection:19] - Đang kết nối tới SQLite Database: d:\Desktop\finance_manager\data\finance.db
+2026-05-22 14:01:37,332 [DEBUG] [database.py:get_connection:22] - Kết nối SQLite thành công.
+2026-05-22 14:01:37,339 [DEBUG] [database.py:db_session:50] - Đã đóng kết nối Database an toàn qua db_session.
+2026-05-22 14:01:37,342 [DEBUG] [finance_service.py:get_all_transactions:187] - Kết quả get_all_transactions(): Lấy ra 1001 giao dịch.
+2026-05-22 14:01:37,359 [DEBUG] [main_controller.py:get_usage:330] - Lấy bảng ngân sách sử dụng tháng 2026-05
+2026-05-22 14:01:37,359 [DEBUG] [finance_service.py:get_usage:433] - Gọi get_usage(month='2026-05')
+2026-05-22 14:01:37,359 [DEBUG] [finance_service.py:get_all_budgets:336] - Gọi get_all_budgets(month='2026-05')
+2026-05-22 14:01:37,360 [DEBUG] [database.py:get_connection:19] - Đang kết nối tới SQLite Database: d:\Desktop\finance_manager\data\finance.db
+2026-05-22 14:01:37,360 [DEBUG] [database.py:get_connection:22] - Kết nối SQLite thành công.
+2026-05-22 14:01:37,361 [DEBUG] [database.py:db_session:50] - Đã đóng kết nối Database an toàn qua db_session.
+2026-05-22 14:01:37,361 [DEBUG] [finance_service.py:get_all_budgets:346] - Kết quả get_all_budgets(): Tìm thấy 0 hạn mức.
+2026-05-22 14:01:37,361 [DEBUG] [finance_service.py:get_spent_by_category:413] - Gọi get_spent_by_category(month='2026-05')
+2026-05-22 14:01:37,362 [DEBUG] [database.py:get_connection:19] - Đang kết nối tới SQLite Database: d:\Desktop\finance_manager\data\finance.db
+2026-05-22 14:01:37,362 [DEBUG] [database.py:get_connection:22] - Kết nối SQLite thành công.
+2026-05-22 14:01:37,364 [DEBUG] [database.py:db_session:50] - Đã đóng kết nối Database an toàn qua db_session.
+2026-05-22 14:01:37,364 [DEBUG] [finance_service.py:get_spent_by_category:426] - Kết quả get_spent_by_category(): {'Di chuyển': 1680000.0, 'Giải trí': 10468000.0, 'Khác': 7105000.0, 'Tiền thuê': 33731000.0, 'Ăn uống': 1990000.0}
+2026-05-22 14:01:37,364 [DEBUG] [finance_service.py:get_usage:465] - Lấy biểu đồ sử dụng ngân sách tháng 2026-05 thành công. Số danh mục: 0
+2026-05-22 14:01:39,469 [INFO] [dashboard_window.py:_on_window_destroy:162] - Giải phóng tài nguyên biểu đồ của DashboardWindow và các Tabs con
+2026-05-22 14:01:39,470 [INFO] [stats_tab.py:cleanup:574] - Giải phóng tài nguyên biểu đồ của StatsTab
+2026-05-22 14:01:39,471 [INFO] [budget_tab.py:cleanup:504] - Giải phóng tài nguyên biểu đồ của BudgetTab
+2026-05-22 14:01:39,471 [INFO] [alerts_tab.py:cleanup:230] - Giải phóng tài nguyên biểu đồ của AlertsTab
+2026-05-22 14:01:39,471 [INFO] [savings_tab.py:cleanup:345] - Giải phóng tài nguyên biểu đồ của SavingsTab
+2026-05-22 14:01:40,689 [INFO] [main.py:main:55] - Ứng dụng kết thúc bình thường.
+2026-05-22 14:02:30,998 [INFO] [main.py:main:25] - =========================================
+2026-05-22 14:02:30,998 [INFO] [main.py:main:26] - Khởi chạy ứng dụng Quản Lý Chi Tiêu Cá Nhân...
+2026-05-22 14:02:30,999 [INFO] [main.py:main:27] - =========================================
+2026-05-22 14:02:30,999 [INFO] [main.py:main:31] - Đang khởi tạo cơ sở dữ liệu...
+2026-05-22 14:02:30,999 [INFO] [database.py:initialize_db:53] - Bắt đầu khởi tạo các bảng cơ sở dữ liệu...
+2026-05-22 14:02:30,999 [DEBUG] [database.py:get_connection:19] - Đang kết nối tới SQLite Database: d:\Desktop\finance_manager\data\finance.db
+2026-05-22 14:02:30,999 [DEBUG] [database.py:get_connection:22] - Kết nối SQLite thành công.
+2026-05-22 14:02:30,999 [DEBUG] [database.py:initialize_db:59] - Đang tạo bảng transactions nếu chưa tồn tại...
+2026-05-22 14:02:31,000 [DEBUG] [database.py:initialize_db:71] - Đang tạo bảng categories nếu chưa tồn tại...
+2026-05-22 14:02:31,000 [DEBUG] [database.py:initialize_db:79] - Đang tạo bảng budgets nếu chưa tồn tại...
+2026-05-22 14:02:31,000 [DEBUG] [database.py:initialize_db:90] - Đang tạo bảng savings_goals nếu chưa tồn tại...
+2026-05-22 14:02:31,000 [DEBUG] [database.py:initialize_db:99] - Kiểm tra và nạp danh mục mặc định...
+2026-05-22 14:02:31,000 [INFO] [database.py:initialize_db:107] - Tất cả các bảng DB đã được khởi tạo và commit thành công.
+2026-05-22 14:02:31,000 [DEBUG] [database.py:initialize_db:117] - Đã đóng kết nối Database an toàn.
+2026-05-22 14:02:31,000 [INFO] [main.py:main:33] - Khởi tạo cơ sở dữ liệu thành công.
+2026-05-22 14:02:31,000 [INFO] [main.py:main:41] - Đang khởi tạo các thành phần giao diện MVC...
+2026-05-22 14:02:31,351 [INFO] [main_window.py:__init__:98] - MainWindow initialized and UI components rendered.
+2026-05-22 14:02:31,351 [DEBUG] [finance_service.py:__init__:20] - Khởi tạo FinanceService thành công.
+2026-05-22 14:02:31,352 [DEBUG] [main_controller.py:__init__:22] - Khởi tạo MainController kết nối với View và FinanceService.
+2026-05-22 14:02:31,352 [INFO] [main_controller.py:load_initial_data:238] - Bắt đầu nạp dữ liệu ban đầu khi khởi động ứng dụng...
+2026-05-22 14:02:31,352 [DEBUG] [main_controller.py:refresh_history:229] - Yêu cầu refresh danh sách lịch sử giao dịch hiển thị.
+2026-05-22 14:02:31,352 [DEBUG] [finance_service.py:get_recent_transactions:239] - Gọi get_recent_transactions(limit=None, keyword='')
+2026-05-22 14:02:31,352 [DEBUG] [database.py:get_connection:19] - Đang kết nối tới SQLite Database: d:\Desktop\finance_manager\data\finance.db
+2026-05-22 14:02:31,353 [DEBUG] [database.py:get_connection:22] - Kết nối SQLite thành công.
+2026-05-22 14:02:31,358 [DEBUG] [database.py:db_session:50] - Đã đóng kết nối Database an toàn qua db_session.
+2026-05-22 14:02:31,358 [DEBUG] [finance_service.py:get_recent_transactions:259] - Lấy danh sách giao dịch gần đây thành công: Tìm thấy 1001 bản ghi.
+2026-05-22 14:02:31,373 [INFO] [main_window.py:apply_filters:330] - Bắt đầu thực hiện tìm kiếm / lọc giao dịch...
+2026-05-22 14:02:31,416 [DEBUG] [main_window.py:task:359] - Đang chạy thread lọc dữ liệu ngầm. Từ khóa: '', Loại: 'Tất cả', Số lượng thô: 1001
+2026-05-22 14:02:31,434 [DEBUG] [main_window.py:task:410] - Đang sắp xếp ngầm danh sách đã lọc theo: 'Thời gian' (desc)
+2026-05-22 14:02:31,422 [INFO] [main_controller.py:load_initial_data:241] - Nạp dữ liệu ban đầu hoàn tất.
+2026-05-22 14:02:31,435 [INFO] [main.py:main:45] - Khởi tạo MVC hoàn tất.
+2026-05-22 14:02:31,435 [INFO] [main.py:main:53] - Bắt đầu chạy mainloop của ứng dụng...
+2026-05-22 14:02:31,785 [DEBUG] [main_window.py:task:427] - Thread lọc ngầm hoàn tất thành công. Số kết quả: 1
+2026-05-22 14:02:31,826 [INFO] [main_window.py:_on_filter_success:444] - Đã cập nhật kết quả lọc lên giao diện. Tìm thấy 1 bản ghi.
+2026-05-22 14:02:35,375 [INFO] [main.py:main:55] - Ứng dụng kết thúc bình thường.
+2026-05-22 14:03:28,015 [INFO] [main.py:main:25] - =========================================
+2026-05-22 14:03:28,016 [INFO] [main.py:main:26] - Khởi chạy ứng dụng Quản Lý Chi Tiêu Cá Nhân...
+2026-05-22 14:03:28,017 [INFO] [main.py:main:27] - =========================================
+2026-05-22 14:03:28,017 [INFO] [main.py:main:31] - Đang khởi tạo cơ sở dữ liệu...
+2026-05-22 14:03:28,017 [INFO] [database.py:initialize_db:53] - Bắt đầu khởi tạo các bảng cơ sở dữ liệu...
+2026-05-22 14:03:28,018 [DEBUG] [database.py:get_connection:19] - Đang kết nối tới SQLite Database: d:\Desktop\finance_manager\data\finance.db
+2026-05-22 14:03:28,018 [DEBUG] [database.py:get_connection:22] - Kết nối SQLite thành công.
+2026-05-22 14:03:28,019 [DEBUG] [database.py:initialize_db:59] - Đang tạo bảng transactions nếu chưa tồn tại...
+2026-05-22 14:03:28,019 [DEBUG] [database.py:initialize_db:71] - Đang tạo bảng categories nếu chưa tồn tại...
+2026-05-22 14:03:28,019 [DEBUG] [database.py:initialize_db:79] - Đang tạo bảng budgets nếu chưa tồn tại...
+2026-05-22 14:03:28,019 [DEBUG] [database.py:initialize_db:90] - Đang tạo bảng savings_goals nếu chưa tồn tại...
+2026-05-22 14:03:28,019 [DEBUG] [database.py:initialize_db:99] - Kiểm tra và nạp danh mục mặc định...
+2026-05-22 14:03:28,019 [INFO] [database.py:initialize_db:107] - Tất cả các bảng DB đã được khởi tạo và commit thành công.
+2026-05-22 14:03:28,019 [DEBUG] [database.py:initialize_db:117] - Đã đóng kết nối Database an toàn.
+2026-05-22 14:03:28,019 [INFO] [main.py:main:33] - Khởi tạo cơ sở dữ liệu thành công.
+2026-05-22 14:03:28,019 [INFO] [main.py:main:41] - Đang khởi tạo các thành phần giao diện MVC...
+2026-05-22 14:03:28,365 [INFO] [main_window.py:__init__:98] - MainWindow initialized and UI components rendered.
+2026-05-22 14:03:28,366 [DEBUG] [finance_service.py:__init__:20] - Khởi tạo FinanceService thành công.
+2026-05-22 14:03:28,366 [DEBUG] [main_controller.py:__init__:22] - Khởi tạo MainController kết nối với View và FinanceService.
+2026-05-22 14:03:28,366 [INFO] [main_controller.py:load_initial_data:238] - Bắt đầu nạp dữ liệu ban đầu khi khởi động ứng dụng...
+2026-05-22 14:03:28,366 [DEBUG] [main_controller.py:refresh_history:229] - Yêu cầu refresh danh sách lịch sử giao dịch hiển thị.
+2026-05-22 14:03:28,366 [DEBUG] [finance_service.py:get_recent_transactions:239] - Gọi get_recent_transactions(limit=None, keyword='')
+2026-05-22 14:03:28,367 [DEBUG] [database.py:get_connection:19] - Đang kết nối tới SQLite Database: d:\Desktop\finance_manager\data\finance.db
+2026-05-22 14:03:28,367 [DEBUG] [database.py:get_connection:22] - Kết nối SQLite thành công.
+2026-05-22 14:03:28,372 [DEBUG] [database.py:db_session:50] - Đã đóng kết nối Database an toàn qua db_session.
+2026-05-22 14:03:28,372 [DEBUG] [finance_service.py:get_recent_transactions:259] - Lấy danh sách giao dịch gần đây thành công: Tìm thấy 1001 bản ghi.
+2026-05-22 14:03:28,384 [INFO] [main_window.py:apply_filters:330] - Bắt đầu thực hiện tìm kiếm / lọc giao dịch...
+2026-05-22 14:03:28,428 [DEBUG] [main_window.py:task:359] - Đang chạy thread lọc dữ liệu ngầm. Từ khóa: '', Loại: 'Tất cả', Số lượng thô: 1001
+2026-05-22 14:03:28,428 [INFO] [main_controller.py:load_initial_data:241] - Nạp dữ liệu ban đầu hoàn tất.
+2026-05-22 14:03:28,438 [DEBUG] [main_window.py:task:410] - Đang sắp xếp ngầm danh sách đã lọc theo: 'Thời gian' (desc)
+2026-05-22 14:03:28,438 [INFO] [main.py:main:45] - Khởi tạo MVC hoàn tất.
+2026-05-22 14:03:28,439 [INFO] [main.py:main:53] - Bắt đầu chạy mainloop của ứng dụng...
+2026-05-22 14:03:28,789 [DEBUG] [main_window.py:task:427] - Thread lọc ngầm hoàn tất thành công. Số kết quả: 1
+2026-05-22 14:03:28,866 [INFO] [main_window.py:_on_filter_success:444] - Đã cập nhật kết quả lọc lên giao diện. Tìm thấy 1 bản ghi.
+2026-05-22 14:03:31,016 [DEBUG] [main_controller.py:get_categories:247] - Gọi get_categories() từ View.
+2026-05-22 14:03:31,016 [DEBUG] [finance_service.py:get_categories:23] - Gọi get_categories()
+2026-05-22 14:03:31,017 [DEBUG] [database.py:get_connection:19] - Đang kết nối tới SQLite Database: d:\Desktop\finance_manager\data\finance.db
+2026-05-22 14:03:31,017 [DEBUG] [database.py:get_connection:22] - Kết nối SQLite thành công.
+2026-05-22 14:03:31,018 [DEBUG] [database.py:db_session:50] - Đã đóng kết nối Database an toàn qua db_session.
+2026-05-22 14:03:31,018 [DEBUG] [finance_service.py:get_categories:30] - Kết quả get_categories(): Lấy ra 7 danh mục.
+2026-05-22 14:03:33,024 [DEBUG] [main_controller.py:get_categories:247] - Gọi get_categories() từ View.
+2026-05-22 14:03:33,024 [DEBUG] [finance_service.py:get_categories:23] - Gọi get_categories()
+2026-05-22 14:03:33,024 [DEBUG] [database.py:get_connection:19] - Đang kết nối tới SQLite Database: d:\Desktop\finance_manager\data\finance.db
+2026-05-22 14:03:33,025 [DEBUG] [database.py:get_connection:22] - Kết nối SQLite thành công.
+2026-05-22 14:03:33,025 [DEBUG] [database.py:db_session:50] - Đã đóng kết nối Database an toàn qua db_session.
+2026-05-22 14:03:33,025 [DEBUG] [finance_service.py:get_categories:30] - Kết quả get_categories(): Lấy ra 7 danh mục.
+2026-05-22 14:03:33,142 [DEBUG] [main_controller.py:get_categories:247] - Gọi get_categories() từ View.
+2026-05-22 14:03:33,142 [DEBUG] [finance_service.py:get_categories:23] - Gọi get_categories()
+2026-05-22 14:03:33,143 [DEBUG] [database.py:get_connection:19] - Đang kết nối tới SQLite Database: d:\Desktop\finance_manager\data\finance.db
+2026-05-22 14:03:33,143 [DEBUG] [database.py:get_connection:22] - Kết nối SQLite thành công.
+2026-05-22 14:03:33,144 [DEBUG] [database.py:db_session:50] - Đã đóng kết nối Database an toàn qua db_session.
+2026-05-22 14:03:33,144 [DEBUG] [finance_service.py:get_categories:30] - Kết quả get_categories(): Lấy ra 7 danh mục.
+2026-05-22 14:03:38,547 [INFO] [main.py:main:55] - Ứng dụng kết thúc bình thường.
+2026-05-22 14:26:44,683 [INFO] [main.py:main:25] - =========================================
+2026-05-22 14:26:44,683 [INFO] [main.py:main:26] - Khởi chạy ứng dụng Quản Lý Chi Tiêu Cá Nhân...
+2026-05-22 14:26:44,683 [INFO] [main.py:main:27] - =========================================
+2026-05-22 14:26:44,684 [INFO] [main.py:main:31] - Đang khởi tạo cơ sở dữ liệu...
+2026-05-22 14:26:44,684 [INFO] [database.py:initialize_db:53] - Bắt đầu khởi tạo các bảng cơ sở dữ liệu...
+2026-05-22 14:26:44,684 [DEBUG] [database.py:get_connection:19] - Đang kết nối tới SQLite Database: d:\Desktop\finance_manager\data\finance.db
+2026-05-22 14:26:44,684 [DEBUG] [database.py:get_connection:22] - Kết nối SQLite thành công.
+2026-05-22 14:26:44,685 [DEBUG] [database.py:initialize_db:59] - Đang tạo bảng transactions nếu chưa tồn tại...
+2026-05-22 14:26:44,685 [DEBUG] [database.py:initialize_db:71] - Đang tạo bảng categories nếu chưa tồn tại...
+2026-05-22 14:26:44,685 [DEBUG] [database.py:initialize_db:79] - Đang tạo bảng budgets nếu chưa tồn tại...
+2026-05-22 14:26:44,685 [DEBUG] [database.py:initialize_db:90] - Đang tạo bảng savings_goals nếu chưa tồn tại...
+2026-05-22 14:26:44,685 [DEBUG] [database.py:initialize_db:99] - Kiểm tra và nạp danh mục mặc định...
+2026-05-22 14:26:44,685 [INFO] [database.py:initialize_db:107] - Tất cả các bảng DB đã được khởi tạo và commit thành công.
+2026-05-22 14:26:44,685 [DEBUG] [database.py:initialize_db:117] - Đã đóng kết nối Database an toàn.
+2026-05-22 14:26:44,685 [INFO] [main.py:main:33] - Khởi tạo cơ sở dữ liệu thành công.
+2026-05-22 14:26:44,686 [INFO] [main.py:main:41] - Đang khởi tạo các thành phần giao diện MVC...
+2026-05-22 14:26:44,938 [INFO] [main_window.py:__init__:98] - MainWindow initialized and UI components rendered.
+2026-05-22 14:26:44,938 [DEBUG] [finance_service.py:__init__:19] - Khởi tạo FinanceService thành công.
+2026-05-22 14:26:44,938 [DEBUG] [main_controller.py:__init__:22] - Khởi tạo MainController kết nối với View và FinanceService.
+2026-05-22 14:26:44,938 [INFO] [main_controller.py:load_initial_data:238] - Bắt đầu nạp dữ liệu ban đầu khi khởi động ứng dụng...
+2026-05-22 14:26:44,938 [DEBUG] [main_controller.py:refresh_history:229] - Yêu cầu refresh danh sách lịch sử giao dịch hiển thị.
+2026-05-22 14:26:44,938 [DEBUG] [finance_service.py:get_recent_transactions:238] - Gọi get_recent_transactions(limit=None, keyword='')
+2026-05-22 14:26:44,938 [DEBUG] [database.py:get_connection:19] - Đang kết nối tới SQLite Database: d:\Desktop\finance_manager\data\finance.db
+2026-05-22 14:26:44,939 [DEBUG] [database.py:get_connection:22] - Kết nối SQLite thành công.
+2026-05-22 14:26:44,941 [DEBUG] [database.py:db_session:50] - Đã đóng kết nối Database an toàn qua db_session.
+2026-05-22 14:26:44,941 [DEBUG] [finance_service.py:get_recent_transactions:258] - Lấy danh sách giao dịch gần đây thành công: Tìm thấy 1001 bản ghi.
+2026-05-22 14:26:44,949 [INFO] [main_window.py:apply_filters:330] - Bắt đầu thực hiện tìm kiếm / lọc giao dịch...
+2026-05-22 14:26:44,979 [DEBUG] [main_window.py:task:359] - Đang chạy thread lọc dữ liệu ngầm. Từ khóa: '', Loại: 'Tất cả', Số lượng thô: 1001
+2026-05-22 14:26:44,979 [INFO] [main_controller.py:load_initial_data:241] - Nạp dữ liệu ban đầu hoàn tất.
+2026-05-22 14:26:44,990 [DEBUG] [main_window.py:task:410] - Đang sắp xếp ngầm danh sách đã lọc theo: 'Thời gian' (desc)
+2026-05-22 14:26:44,990 [INFO] [main.py:main:45] - Khởi tạo MVC hoàn tất.
+2026-05-22 14:26:44,990 [INFO] [main.py:main:53] - Bắt đầu chạy mainloop của ứng dụng...
+2026-05-22 14:26:45,340 [DEBUG] [main_window.py:task:427] - Thread lọc ngầm hoàn tất thành công. Số kết quả: 1
+2026-05-22 14:26:45,402 [INFO] [main_window.py:_on_filter_success:444] - Đã cập nhật kết quả lọc lên giao diện. Tìm thấy 1 bản ghi.
+2026-05-22 14:26:56,436 [INFO] [time_filter_dropdown.py:apply_filter:383] - Áp dụng lọc Xem theo thời gian: Từ 01/04/2026 đến 30/04/2026 (Preset: Tháng trước)
+2026-05-22 14:26:56,488 [INFO] [main_window.py:apply_filters:330] - Bắt đầu thực hiện tìm kiếm / lọc giao dịch...
+2026-05-22 14:26:56,559 [DEBUG] [main_window.py:task:359] - Đang chạy thread lọc dữ liệu ngầm. Từ khóa: '', Loại: 'Tất cả', Số lượng thô: 1001
+2026-05-22 14:26:56,572 [DEBUG] [main_window.py:task:410] - Đang sắp xếp ngầm danh sách đã lọc theo: 'Thời gian' (desc)
+2026-05-22 14:26:56,927 [DEBUG] [main_window.py:task:427] - Thread lọc ngầm hoàn tất thành công. Số kết quả: 229
+2026-05-22 14:26:57,410 [INFO] [main_window.py:_on_filter_success:444] - Đã cập nhật kết quả lọc lên giao diện. Tìm thấy 229 bản ghi.
+2026-05-22 14:26:59,900 [INFO] [main_window.py:on_export_selected:678] - Yêu cầu xuất 3 giao dịch đã chọn
+2026-05-22 14:27:14,971 [INFO] [main_controller.py:export_selected_csv:141] - Controller nhận yêu cầu xuất 3 giao dịch được chọn ra: D:/Desktop/bbbb.csv
+2026-05-22 14:27:15,267 [INFO] [finance_service.py:export_selected_to_csv:157] - Bắt đầu xuất các giao dịch được chọn ra file CSV: D:/Desktop/bbbb.csv
+2026-05-22 14:27:15,267 [DEBUG] [database.py:get_connection:19] - Đang kết nối tới SQLite Database: d:\Desktop\finance_manager\data\finance.db
+2026-05-22 14:27:15,268 [DEBUG] [database.py:get_connection:22] - Kết nối SQLite thành công.
+2026-05-22 14:27:15,270 [DEBUG] [database.py:db_session:50] - Đã đóng kết nối Database an toàn qua db_session.
+2026-05-22 14:27:15,277 [INFO] [finance_service.py:export_selected_to_csv:172] - Xuất file CSV các giao dịch được chọn thành công! Đã ghi 3 giao dịch vào D:/Desktop/bbbb.csv
+2026-05-22 14:27:15,290 [INFO] [main_controller.py:_on_export_success:129] - Xuất dữ liệu CSV thành công từ background thread.
+2026-05-22 14:27:29,924 [INFO] [main_controller.py:import_csv:89] - Controller nhận yêu cầu nhập CSV từ: D:/Desktop/bbbb.csv
+2026-05-22 14:27:30,351 [INFO] [finance_service.py:import_from_csv:114] - Bắt đầu nhập giao dịch từ file CSV: D:/Desktop/bbbb.csv
+2026-05-22 14:27:30,366 [DEBUG] [finance_service.py:import_from_csv:117] - Đã đọc file CSV. Số dòng dữ liệu thô: 3
+2026-05-22 14:27:30,366 [DEBUG] [finance_service.py:import_from_csv:126] - Đã định dạng chuẩn hóa cột 'date' cho SQLite.
+2026-05-22 14:27:30,367 [DEBUG] [database.py:get_connection:19] - Đang kết nối tới SQLite Database: d:\Desktop\finance_manager\data\finance.db
+2026-05-22 14:27:30,367 [DEBUG] [database.py:get_connection:22] - Kết nối SQLite thành công.
+2026-05-22 14:27:30,373 [DEBUG] [database.py:db_session:39] - Database transaction committed thành công.
+2026-05-22 14:27:30,373 [DEBUG] [database.py:db_session:50] - Đã đóng kết nối Database an toàn qua db_session.
+2026-05-22 14:27:30,373 [INFO] [finance_service.py:import_from_csv:130] - Nhập dữ liệu thành công! Đã thêm 3 dòng dữ liệu từ CSV vào bảng transactions.
+2026-05-22 14:27:30,376 [INFO] [main_controller.py:_on_import_success:102] - Nhập dữ liệu CSV thành công từ background thread.
+2026-05-22 14:27:30,613 [DEBUG] [main_controller.py:refresh_history:229] - Yêu cầu refresh danh sách lịch sử giao dịch hiển thị.
+2026-05-22 14:27:30,613 [DEBUG] [finance_service.py:get_recent_transactions:238] - Gọi get_recent_transactions(limit=None, keyword='')
+2026-05-22 14:27:30,613 [DEBUG] [database.py:get_connection:19] - Đang kết nối tới SQLite Database: d:\Desktop\finance_manager\data\finance.db
+2026-05-22 14:27:30,615 [DEBUG] [database.py:get_connection:22] - Kết nối SQLite thành công.
+2026-05-22 14:27:30,619 [DEBUG] [database.py:db_session:50] - Đã đóng kết nối Database an toàn qua db_session.
+2026-05-22 14:27:30,619 [DEBUG] [finance_service.py:get_recent_transactions:258] - Lấy danh sách giao dịch gần đây thành công: Tìm thấy 1004 bản ghi.
+2026-05-22 14:27:30,626 [INFO] [main_window.py:apply_filters:330] - Bắt đầu thực hiện tìm kiếm / lọc giao dịch...
+2026-05-22 14:27:30,821 [DEBUG] [main_window.py:task:359] - Đang chạy thread lọc dữ liệu ngầm. Từ khóa: '', Loại: 'Tất cả', Số lượng thô: 1004
+2026-05-22 14:27:30,833 [DEBUG] [main_window.py:task:410] - Đang sắp xếp ngầm danh sách đã lọc theo: 'Thời gian' (desc)
+2026-05-22 14:27:31,185 [DEBUG] [main_window.py:task:427] - Thread lọc ngầm hoàn tất thành công. Số kết quả: 232
+2026-05-22 14:27:31,660 [INFO] [main_window.py:_on_filter_success:444] - Đã cập nhật kết quả lọc lên giao diện. Tìm thấy 232 bản ghi.
+2026-05-22 14:28:36,755 [INFO] [time_filter_dropdown.py:apply_filter:372] - Áp dụng lọc Xem theo thời gian: Tất cả
+2026-05-22 14:28:36,834 [INFO] [main_window.py:apply_filters:330] - Bắt đầu thực hiện tìm kiếm / lọc giao dịch...
+2026-05-22 14:28:37,333 [DEBUG] [main_window.py:task:359] - Đang chạy thread lọc dữ liệu ngầm. Từ khóa: '', Loại: 'Tất cả', Số lượng thô: 1004
+2026-05-22 14:28:37,345 [DEBUG] [main_window.py:task:410] - Đang sắp xếp ngầm danh sách đã lọc theo: 'Thời gian' (desc)
+2026-05-22 14:28:37,705 [DEBUG] [main_window.py:task:427] - Thread lọc ngầm hoàn tất thành công. Số kết quả: 1004
+2026-05-22 14:28:38,202 [INFO] [main_window.py:_on_filter_success:444] - Đã cập nhật kết quả lọc lên giao diện. Tìm thấy 1004 bản ghi.
+2026-05-22 14:28:41,661 [INFO] [main_window.py:on_delete_selected:666] - Yêu cầu xóa các giao dịch được chọn: {1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125, 126, 127, 128, 129, 130, 131, 132, 133, 134, 135, 136, 137, 138, 139, 140, 141, 142, 143, 144, 145, 146, 147, 148, 149, 150, 151, 152, 153, 154, 155, 156, 157, 158, 159, 160, 161, 162, 163, 164, 165, 166, 167, 168, 169, 170, 171, 172, 173, 174, 175, 176, 177, 178, 179, 180, 181, 182, 183, 184, 185, 186, 187, 188, 189, 190, 191, 192, 193, 194, 195, 196, 197, 198, 199, 200, 201, 202, 203, 204, 205, 206, 207, 208, 209, 210, 211, 212, 213, 214, 215, 216, 217, 218, 219, 220, 221, 222, 223, 224, 225, 226, 227, 228, 229, 230, 231, 232, 233, 234, 235, 236, 237, 238, 239, 240, 241, 242, 243, 244, 245, 246, 247, 248, 249, 250, 251, 252, 253, 254, 255, 256, 257, 258, 259, 260, 261, 262, 263, 264, 265, 266, 267, 268, 269, 270, 271, 272, 273, 274, 275, 276, 277, 278, 279, 280, 281, 282, 283, 284, 285, 286, 287, 288, 289, 290, 291, 292, 293, 294, 295, 296, 297, 298, 299, 300, 301, 302, 303, 304, 305, 306, 307, 308, 309, 310, 311, 312, 313, 314, 315, 316, 317, 318, 319, 320, 321, 322, 323, 324, 325, 326, 327, 328, 329, 330, 331, 332, 333, 334, 335, 336, 337, 338, 339, 340, 341, 342, 343, 344, 345, 346, 347, 348, 349, 350, 351, 352, 353, 354, 355, 356, 357, 358, 359, 360, 361, 362, 363, 364, 365, 366, 367, 368, 369, 370, 371, 372, 373, 374, 375, 376, 377, 378, 379, 380, 381, 382, 383, 384, 385, 386, 387, 388, 389, 390, 391, 392, 393, 394, 395, 396, 397, 398, 399, 400, 401, 402, 403, 404, 405, 406, 407, 408, 409, 410, 411, 412, 413, 414, 415, 416, 417, 418, 419, 420, 421, 422, 423, 424, 425, 426, 427, 428, 429, 430, 431, 432, 433, 434, 435, 436, 437, 438, 439, 440, 441, 442, 443, 444, 445, 446, 447, 448, 449, 450, 451, 452, 453, 454, 455, 456, 457, 458, 459, 460, 461, 462, 463, 464, 465, 466, 467, 468, 469, 470, 471, 472, 473, 474, 475, 476, 477, 478, 479, 480, 481, 482, 483, 484, 485, 486, 487, 488, 489, 490, 491, 492, 493, 494, 495, 496, 497, 498, 499, 500, 501, 502, 503, 504, 505, 506, 507, 508, 509, 510, 511, 512, 513, 514, 515, 516, 517, 518, 519, 520, 521, 522, 523, 524, 525, 526, 527, 528, 529, 530, 531, 532, 533, 534, 535, 536, 537, 538, 539, 540, 541, 542, 543, 544, 545, 546, 547, 548, 549, 550, 551, 552, 553, 554, 555, 556, 557, 558, 559, 560, 561, 562, 563, 564, 565, 566, 567, 568, 569, 570, 571, 572, 573, 574, 575, 576, 577, 578, 579, 580, 581, 582, 583, 584, 585, 586, 587, 588, 589, 590, 591, 592, 593, 594, 595, 596, 597, 598, 599, 600, 601, 602, 603, 604, 605, 606, 607, 608, 609, 610, 611, 612, 613, 614, 615, 616, 617, 618, 619, 620, 621, 622, 623, 624, 625, 626, 627, 628, 629, 630, 631, 632, 633, 634, 635, 636, 637, 638, 639, 640, 641, 642, 643, 644, 645, 646, 647, 648, 649, 650, 651, 652, 653, 654, 655, 656, 657, 658, 659, 660, 661, 662, 663, 664, 665, 666, 667, 668, 669, 670, 671, 672, 673, 674, 675, 676, 677, 678, 679, 680, 681, 682, 683, 684, 685, 686, 687, 688, 689, 690, 691, 692, 693, 694, 695, 696, 697, 698, 699, 700, 701, 702, 703, 704, 705, 706, 707, 708, 709, 710, 711, 712, 713, 714, 715, 716, 717, 718, 719, 720, 721, 722, 723, 724, 725, 726, 727, 728, 729, 730, 731, 732, 733, 734, 735, 736, 737, 738, 739, 740, 741, 742, 743, 744, 745, 746, 747, 748, 749, 750, 751, 752, 753, 754, 755, 756, 757, 758, 759, 760, 761, 762, 763, 764, 765, 766, 767, 768, 769, 770, 771, 772, 773, 774, 775, 776, 777, 778, 779, 780, 781, 782, 783, 784, 785, 786, 787, 788, 789, 790, 791, 792, 793, 794, 795, 796, 797, 798, 799, 800, 801, 802, 803, 804, 805, 806, 807, 808, 809, 810, 811, 812, 813, 814, 815, 816, 817, 818, 819, 820, 821, 822, 823, 824, 825, 826, 827, 828, 829, 830, 831, 832, 833, 834, 835, 836, 837, 838, 839, 840, 841, 842, 843, 844, 845, 846, 847, 848, 849, 850, 851, 852, 853, 854, 855, 856, 857, 858, 859, 860, 861, 862, 863, 864, 865, 866, 867, 868, 869, 870, 871, 872, 873, 874, 875, 876, 877, 878, 879, 880, 881, 882, 883, 884, 885, 886, 887, 888, 889, 890, 891, 892, 893, 894, 895, 896, 897, 898, 899, 900, 901, 902, 903, 904, 905, 906, 907, 908, 909, 910, 911, 912, 913, 914, 915, 916, 917, 918, 919, 920, 921, 922, 923, 924, 925, 926, 927, 928, 929, 930, 931, 932, 933, 934, 935, 936, 937, 938, 939, 940, 941, 942, 943, 944, 945, 946, 947, 948, 949, 950, 951, 952, 953, 954, 955, 956, 957, 958, 959, 960, 961, 962, 963, 964, 965, 966, 967, 968, 969, 970, 971, 972, 973, 974, 975, 976, 977, 978, 979, 980, 981, 982, 983, 984, 985, 986, 987, 988, 989, 990, 991, 992, 993, 994, 995, 996, 997, 998, 999, 1000, 1001, 1002, 1003, 1004}
+2026-05-22 14:28:42,439 [INFO] [main_controller.py:delete_transactions:74] - Controller nhận yêu cầu xóa các giao dịch
+2026-05-22 14:28:42,439 [INFO] [finance_service.py:delete_transactions:97] - Yêu cầu xóa các giao dịch
+2026-05-22 14:28:42,440 [DEBUG] [database.py:get_connection:19] - Đang kết nối tới SQLite Database: d:\Desktop\finance_manager\data\finance.db
+2026-05-22 14:28:42,440 [DEBUG] [database.py:get_connection:22] - Kết nối SQLite thành công.
+2026-05-22 14:28:42,446 [WARNING] [finance_service.py:delete_transactions:106] - Bảng transactions đã trống hoàn toàn. Reset autoincrement sequence...
+2026-05-22 14:28:42,451 [DEBUG] [database.py:db_session:39] - Database transaction committed thành công.
+2026-05-22 14:28:42,452 [DEBUG] [database.py:db_session:50] - Đã đóng kết nối Database an toàn qua db_session.
+2026-05-22 14:28:42,452 [INFO] [finance_service.py:delete_transactions:108] - Đã xóa thành công 1004 giao dịch.
+2026-05-22 14:28:42,458 [DEBUG] [main_controller.py:refresh_history:229] - Yêu cầu refresh danh sách lịch sử giao dịch hiển thị.
+2026-05-22 14:28:42,459 [DEBUG] [finance_service.py:get_recent_transactions:238] - Gọi get_recent_transactions(limit=None, keyword='')
+2026-05-22 14:28:42,459 [DEBUG] [database.py:get_connection:19] - Đang kết nối tới SQLite Database: d:\Desktop\finance_manager\data\finance.db
+2026-05-22 14:28:42,461 [DEBUG] [database.py:get_connection:22] - Kết nối SQLite thành công.
+2026-05-22 14:28:42,461 [DEBUG] [database.py:db_session:50] - Đã đóng kết nối Database an toàn qua db_session.
+2026-05-22 14:28:42,461 [DEBUG] [finance_service.py:get_recent_transactions:258] - Lấy danh sách giao dịch gần đây thành công: Tìm thấy 0 bản ghi.
+2026-05-22 14:28:42,461 [INFO] [main_window.py:apply_filters:330] - Bắt đầu thực hiện tìm kiếm / lọc giao dịch...
+2026-05-22 14:28:42,977 [DEBUG] [main_window.py:task:359] - Đang chạy thread lọc dữ liệu ngầm. Từ khóa: '', Loại: 'Tất cả', Số lượng thô: 0
+2026-05-22 14:28:43,327 [DEBUG] [main_window.py:task:427] - Thread lọc ngầm hoàn tất thành công. Số kết quả: 0
+2026-05-22 14:28:43,398 [INFO] [main_window.py:_on_filter_success:444] - Đã cập nhật kết quả lọc lên giao diện. Tìm thấy 0 bản ghi.
+2026-05-22 14:28:44,086 [INFO] [main.py:main:55] - Ứng dụng kết thúc bình thường.
